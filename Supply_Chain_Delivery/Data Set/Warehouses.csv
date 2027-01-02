@@ -1,0 +1,11 @@
+﻿Warehouse_ID,Warehouse_Name,City,Region,Capacity,Warehouse_Tier
+WH001,Delhi Distribution Centre,Delhi,North,15657,Tier 1
+WH002,Jaipur Distribution Centre,Jaipur,North,22269,Tier 3
+WH003,Bengaluru Distribution Centre,Bengaluru,South,14274,Tier 1
+WH004,Chennai Distribution Centre,Chennai,South,19215,Tier 1
+WH005,Mumbai Distribution Centre,Mumbai,West,8440,Tier 3
+WH006,Pune Distribution Centre,Pune,West,16819,Tier 3
+WH007,Ahmedabad Distribution Centre,Ahmedabad,West,16700,Tier 2
+WH008,Kolkata Distribution Centre,Kolkata,East,20042,Tier 3
+WH009,Bhubaneswar Distribution Centre,Bhubaneswar,East,9091,Tier 1
+WH010,Lucknow Distribution Centre,Lucknow,North,24460,Tier 1

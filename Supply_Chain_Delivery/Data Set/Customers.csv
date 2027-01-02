@@ -1,0 +1,2001 @@
+﻿Customer_ID,Customer_Name,City,State,Region,Customer_Segment
+CUST00001,Customer 00001,Bengaluru,Southern States,South,Small Business
+CUST00002,Customer 00002,Mumbai,Western States,West,Retail
+CUST00003,Customer 00003,Patna,Eastern States,East,Retail
+CUST00004,Customer 00004,Pune,Western States,West,Small Business
+CUST00005,Customer 00005,Delhi,Delhi/NCR & North,North,Small Business
+CUST00006,Customer 00006,Hyderabad,Southern States,South,Corporate
+CUST00007,Customer 00007,Bhubaneswar,Eastern States,East,Retail
+CUST00008,Customer 00008,Jaipur,Delhi/NCR & North,North,Retail
+CUST00009,Customer 00009,Kochi,Southern States,South,Retail
+CUST00010,Customer 00010,Surat,Western States,West,Retail
+CUST00011,Customer 00011,Ranchi,Eastern States,East,Small Business
+CUST00012,Customer 00012,Kochi,Southern States,South,Small Business
+CUST00013,Customer 00013,Mumbai,Western States,West,Corporate
+CUST00014,Customer 00014,Guwahati,Eastern States,East,Corporate
+CUST00015,Customer 00015,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00016,Customer 00016,Hyderabad,Southern States,South,Retail
+CUST00017,Customer 00017,Bhubaneswar,Eastern States,East,Retail
+CUST00018,Customer 00018,Dehradun,Delhi/NCR & North,North,Retail
+CUST00019,Customer 00019,Surat,Western States,West,Retail
+CUST00020,Customer 00020,Ranchi,Eastern States,East,Corporate
+CUST00021,Customer 00021,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00022,Customer 00022,Delhi,Delhi/NCR & North,North,Retail
+CUST00023,Customer 00023,Ranchi,Eastern States,East,Retail
+CUST00024,Customer 00024,Bengaluru,Southern States,South,Retail
+CUST00025,Customer 00025,,Eastern States,East,Retail
+CUST00026,Customer 00026,Pune,Western States,West,Retail
+CUST00027,Customer 00027,Kochi,Southern States,South,Small Business
+CUST00028,Customer 00028,Bhubaneswar,Eastern States,East,Retail
+CUST00029,Customer 00029,Coimbatore,Southern States,South,Corporate
+CUST00030,Customer 00030,Ahmedabad,Western States,West,Corporate
+CUST00031,Customer 00031,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST00032,Customer 00032,Chennai,Southern States,South,Corporate
+CUST00033,Customer 00033,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00034,Customer 00034,Hyderabad,Southern States,South,Corporate
+CUST00035,Customer 00035,Lucknow,Delhi/NCR & North,North,Retail
+CUST00036,Customer 00036,Pune,Western States,West,Small Business
+CUST00037,Customer 00037,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00038,Customer 00038,Dehradun,Delhi/NCR & North,North,Retail
+CUST00039,Customer 00039,Hyderabad,Southern States,South,Retail
+CUST00040,Customer 00040,Ahmedabad,Western States,West,Retail
+CUST00041,Customer 00041,Coimbatore,Southern States,South,Retail
+CUST00042,Customer 00042,Coimbatore,Southern States,South,Retail
+CUST00043,Customer 00043,Ahmedabad,Western States,West,Retail
+CUST00044,Customer 00044,Ranchi,Eastern States,East,Corporate
+CUST00045,Customer 00045,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00046,Customer 00046,Ranchi,Eastern States,East,Retail
+CUST00047,Customer 00047,Surat,Western States,West,Retail
+CUST00048,Customer 00048,Kochi,Southern States,South,Retail
+CUST00049,Customer 00049,Nagpur,Western States,West,Retail
+CUST00050,Customer 00050,Lucknow,Delhi/NCR & North,North,Retail
+CUST00051,Customer 00051,Mumbai,Western States,West,Retail
+CUST00052,Customer 00052,Surat,Western States,West,Corporate
+CUST00053,Customer 00053,Bengaluru,Southern States,South,Small Business
+CUST00054,Customer 00054,Bhubaneswar,Eastern States,East,Corporate
+CUST00055,Customer 00055,Ranchi,Eastern States,East,Retail
+CUST00056,Customer 00056,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00057,Customer 00057,Nagpur,Western States,West,Small Business
+CUST00058,Customer 00058,Kolkata,Eastern States,East,Retail
+CUST00059,Customer 00059,Chennai,Southern States,South,Corporate
+CUST00060,Customer 00060,Bhubaneswar,Eastern States,East,Small Business
+CUST00061,Customer 00061,Nagpur,Western States,West,Retail
+CUST00062,Customer 00062,Dehradun,Delhi/NCR & North,North,Retail
+CUST00063,Customer 00063,Chennai,Southern States,South,Retail
+CUST00064,Customer 00064,Pune,Western States,West,Small Business
+CUST00065,Customer 00065,Lucknow,Delhi/NCR & North,North,Retail
+CUST00066,Customer 00066,Nagpur,Western States,West,Small Business
+CUST00067,Customer 00067,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00068,Customer 00068,Guwahati,Eastern States,East,Retail
+CUST00069,Customer 00069,Delhi,Delhi/NCR & North,North,Corporate
+CUST00070,Customer 00070,Delhi,Delhi/NCR & North,North,Small Business
+CUST00071,Customer 00071,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00072,Customer 00072,Ahmedabad,Western States,West,Corporate
+CUST00073,Customer 00073,Hyderabad,Southern States,South,Small Business
+CUST00074,Customer 00074,Coimbatore,Southern States,South,Corporate
+CUST00075,Customer 00075,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00076,Customer 00076,Guwahati,Eastern States,East,Corporate
+CUST00077,Customer 00077,Chennai,Southern States,South,Small Business
+CUST00078,Customer 00078,Coimbatore,Southern States,South,Retail
+CUST00079,Customer 00079,Guwahati,Eastern States,East,Corporate
+CUST00080,Customer 00080,Kochi,Southern States,South,Small Business
+CUST00081,Customer 00081,Mumbai,Western States,West,Small Business
+CUST00082,Customer 00082,Coimbatore,Southern States,South,Retail
+CUST00083,Customer 00083,Coimbatore,Southern States,South,Retail
+CUST00084,Customer 00084,Ahmedabad,Western States,West,Small Business
+CUST00085,Customer 00085,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00086,Customer 00086,Bengaluru,Southern States,South,Retail
+CUST00087,Customer 00087,Chennai,Southern States,South,Corporate
+CUST00088,Customer 00088,Kolkata,Eastern States,East,Corporate
+CUST00089,Customer 00089,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00090,Customer 00090,Bengaluru,Southern States,South,Retail
+CUST00091,Customer 00091,Dehradun,Delhi/NCR & North,North,Retail
+CUST00092,Customer 00092,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00093,Customer 00093,Hyderabad,Southern States,South,Retail
+CUST00094,Customer 00094,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00095,Customer 00095,Guwahati,Eastern States,East,Retail
+CUST00096,Customer 00096,Nagpur,Western States,West,Retail
+CUST00097,Customer 00097,Mumbai,Western States,West,Retail
+CUST00098,Customer 00098,Kolkata,Eastern States,East,Retail
+CUST00099,Customer 00099,Ahmedabad,Western States,West,Small Business
+CUST00100,Customer 00100,Bhubaneswar,Eastern States,East,Retail
+CUST00101,Customer 00101,Nagpur,Western States,West,Small Business
+CUST00102,Customer 00102,Lucknow,Delhi/NCR & North,North,Retail
+CUST00103,Customer 00103,Delhi,Delhi/NCR & North,North,Small Business
+CUST00104,Customer 00104,Guwahati,Eastern States,East,Retail
+CUST00105,Customer 00105,Kolkata,Eastern States,East,Retail
+CUST00106,Customer 00106,Nagpur,Western States,West,Small Business
+CUST00107,Customer 00107,Pune,Western States,West,Corporate
+CUST00108,Customer 00108,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00109,Customer 00109,Kolkata,Eastern States,East,Retail
+CUST00110,Customer 00110,Surat,Western States,West,Retail
+CUST00111,Customer 00111,Guwahati,Eastern States,East,Retail
+CUST00112,Customer 00112,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST00113,Customer 00113,Jaipur,Delhi/NCR & North,North,Retail
+CUST00114,Customer 00114,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00115,Customer 00115,Chennai,Southern States,South,small business 
+CUST00116,Customer 00116,Pune,Western States,West,Retail
+CUST00117,Customer 00117,Surat,Western States,West,Retail
+CUST00118,Customer 00118,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00119,Customer 00119,Dehradun,Delhi/NCR & North,North,Retail
+CUST00120,Customer 00120,Jaipur,Delhi/NCR & North,North,Small Business
+CUST00121,Customer 00121,Nagpur,Western States,West,Corporate
+CUST00122,Customer 00122,Pune,Western States,West,Corporate
+CUST00123,Customer 00123,Nagpur,Western States,West,Retail
+CUST00124,Customer 00124,Pune,Western States,West,Retail
+CUST00125,Customer 00125,Surat,Western States,West,Retail
+CUST00126,Customer 00126,Bengaluru,Southern States,South,Retail
+CUST00127,Customer 00127,Kolkata,Eastern States,East,Corporate
+CUST00128,Customer 00128,Surat,Western States,West,Corporate
+CUST00129,Customer 00129,Pune,Western States,West,Retail
+CUST00130,Customer 00130,Delhi,Delhi/NCR & North,North,Retail
+CUST00131,Customer 00131,Jaipur,Delhi/NCR & North,North,Retail
+CUST00132,Customer 00132,Bengaluru,Southern States,South,Retail
+CUST00133,Customer 00133,Mumbai,Western States,West,Retail
+CUST00134,Customer 00134,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00135,Customer 00135,Surat,Western States,West,Retail
+CUST00136,Customer 00136,Jaipur,Delhi/NCR & North,North,Retail
+CUST00137,Customer 00137,Surat,Western States,West,Small Business
+CUST00138,Customer 00138,Ahmedabad,Western States,West,Corporate
+CUST00139,Customer 00139,Mumbai,Western States,West,Retail
+CUST00140,Customer 00140,Dehradun,Delhi/NCR & North,North,Retail
+CUST00141,Customer 00141,Chennai,Southern States,South,Small Business
+CUST00142,Customer 00142,Kochi,Southern States,South,Retail
+CUST00143,Customer 00143,Kolkata,Eastern States,East,Small Business
+CUST00144,Customer 00144,Jaipur,Delhi/NCR & North,North,Retail
+CUST00145,Customer 00145,Chennai,Southern States,South,Retail
+CUST00146,Customer 00146,Kolkata,Eastern States,East,Retail
+CUST00147,Customer 00147,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00148,Customer 00148,Patna,Eastern States,East,Small Business
+CUST00149,Customer 00149,Patna,Eastern States,East,Retail
+CUST00150,Customer 00150,Lucknow,Delhi/NCR & North,North,Retail
+CUST00151,Customer 00151,Lucknow,Delhi/NCR & North,North,Retail
+CUST00152,Customer 00152,Lucknow,Delhi/NCR & North,North,Retail
+CUST00153,Customer 00153,Delhi,Delhi/NCR & North,North,Small Business
+CUST00154,Customer 00154,Jaipur,Delhi/NCR & North,North,Retail
+CUST00155,Customer 00155,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00156,Customer 00156,Patna,Eastern States,East,Corporate
+CUST00157,Customer 00157,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00158,Customer 00158,Kochi,Southern States,South,Retail
+CUST00159,Customer 00159,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00160,Customer 00160,Kochi,Southern States,South,Corporate
+CUST00161,Customer 00161,Guwahati,Eastern States,East,Small Business
+CUST00162,Customer 00162,Guwahati,Eastern States,East,Corporate
+CUST00163,Customer 00163,Pune,Western States,West,Corporate
+CUST00164,Customer 00164,Pune,Western States,West,Small Business
+CUST00165,Customer 00165,Delhi,Delhi/NCR & North,North,Retail
+CUST00166,Customer 00166,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00167,Customer 00167,Guwahati,Eastern States,East,Corporate
+CUST00168,Customer 00168,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00169,Customer 00169,Jaipur,Delhi/NCR & North,North,Retail
+CUST00170,Customer 00170,Coimbatore,Southern States,South,Small Business
+CUST00171,Customer 00171,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00172,Customer 00172,Bengaluru,Southern States,South,Small Business
+CUST00173,Customer 00173,Coimbatore,Southern States,South,Retail
+CUST00174,Customer 00174,Lucknow,Delhi/NCR & North,North,Retail
+CUST00175,Customer 00175,Ahmedabad,Western States,West,Small Business
+CUST00176,Customer 00176,Kolkata,Eastern States,East,Corporate
+CUST00177,Customer 00177,Jaipur,Delhi/NCR & North,North,Retail
+CUST00178,Customer 00178,Guwahati,Eastern States,East,Retail
+CUST00179,Customer 00179,Guwahati,Eastern States,East,Small Business
+CUST00180,Customer 00180,Surat,Western States,West,Retail
+CUST00181,Customer 00181,Bhubaneswar,Eastern States,East,Corporate
+CUST00182,Customer 00182,,Western States,West,Retail
+CUST00183,Customer 00183,Hyderabad,Southern States,South,Retail
+CUST00184,Customer 00184,Coimbatore,Southern States,South,Retail
+CUST00185,Customer 00185,Hyderabad,Southern States,South,Retail
+CUST00186,Customer 00186,Ahmedabad,Western States,West,retail 
+CUST00187,Customer 00187,Hyderabad,Southern States,South,Retail
+CUST00188,Customer 00188,Guwahati,Eastern States,East,Retail
+CUST00189,Customer 00189,Ranchi,Eastern States,East,Corporate
+CUST00190,Customer 00190,Jaipur,Delhi/NCR & North,North,Retail
+CUST00191,Customer 00191,Mumbai,Western States,West,Retail
+CUST00192,Customer 00192,Bhubaneswar,Eastern States,East,Retail
+CUST00193,Customer 00193,Nagpur,Western States,West,Retail
+CUST00194,Customer 00194,Hyderabad,Southern States,South,Retail
+CUST00195,Customer 00195,Delhi,Delhi/NCR & North,North,Corporate
+CUST00196,Customer 00196,Bengaluru,Southern States,South,Retail
+CUST00197,Customer 00197,Chennai,Southern States,South,Small Business
+CUST00198,Customer 00198,Chennai,Southern States,South,Retail
+CUST00199,Customer 00199,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00200,Customer 00200,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00201,Customer 00201,Guwahati,Eastern States,East,Retail
+CUST00202,Customer 00202,Bhubaneswar,Eastern States,East,Retail
+CUST00203,Customer 00203,Kochi,Southern States,South,Corporate
+CUST00204,Customer 00204,Pune,Western States,West,Small Business
+CUST00205,Customer 00205,Ahmedabad,Western States,West,Retail
+CUST00206,Customer 00206,Chennai,Southern States,South,Small Business
+CUST00207,Customer 00207,Hyderabad,Southern States,South,Small Business
+CUST00208,Customer 00208,Mumbai,Western States,West,Retail
+CUST00209,Customer 00209,Bengaluru,Southern States,South,Retail
+CUST00210,Customer 00210,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00211,Customer 00211,Pune,Western States,West,Corporate
+CUST00212,Customer 00212,Lucknow,Delhi/NCR & North,North,Retail
+CUST00213,Customer 00213,Pune,Western States,West,Small Business
+CUST00214,Customer 00214,Mumbai,Western States,West,Corporate
+CUST00215,Customer 00215,Hyderabad,Southern States,South,Retail
+CUST00216,Customer 00216,Mumbai,Western States,West,Corporate
+CUST00217,Customer 00217,Delhi,Delhi/NCR & North,North,Retail
+CUST00218,Customer 00218,Coimbatore,Southern States,South,Retail
+CUST00219,Customer 00219,Mumbai,Western States,West,Retail
+CUST00220,Customer 00220,Surat,Western States,West,Small Business
+CUST00221,Customer 00221,Pune,Western States,West,Retail
+CUST00222,Customer 00222,Lucknow,Delhi/NCR & North,North,Retail
+CUST00223,Customer 00223,Ahmedabad,Western States,West,Retail
+CUST00224,Customer 00224,Delhi,Delhi/NCR & North,North,Retail
+CUST00225,Customer 00225,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00226,Customer 00226,Hyderabad,Southern States,South,Retail
+CUST00227,Customer 00227,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00228,Customer 00228,Patna,Eastern States,East,Corporate
+CUST00229,Customer 00229,Hyderabad,Southern States,South,Retail
+CUST00230,Customer 00230,Hyderabad,Southern States,South,Small Business
+CUST00231,Customer 00231,Lucknow,Delhi/NCR & North,North,Retail
+CUST00232,Customer 00232,Hyderabad,Southern States,South,Corporate
+CUST00233,Customer 00233,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00234,Customer 00234,Mumbai,Western States,West,Retail
+CUST00235,Customer 00235,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00236,Customer 00236,Ranchi,Eastern States,East,Retail
+CUST00237,Customer 00237,Bhubaneswar,Eastern States,East,Retail
+CUST00238,Customer 00238,Chennai,Southern States,South,Corporate
+CUST00239,Customer 00239,Lucknow,Delhi/NCR & North,North,Retail
+CUST00240,Customer 00240,Hyderabad,Southern States,South,Retail
+CUST00241,Customer 00241,Chennai,Southern States,South,Retail
+CUST00242,Customer 00242,Nagpur,Western States,West,Retail
+CUST00243,Customer 00243,Delhi,Delhi/NCR & North,North,Small Business
+CUST00244,Customer 00244,Ranchi,Eastern States,East,Retail
+CUST00245,Customer 00245,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00246,Customer 00246,Delhi,Delhi/NCR & North,North,Corporate
+CUST00247,Customer 00247,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00248,Customer 00248,Coimbatore,Southern States,South,Retail
+CUST00249,Customer 00249,Bhubaneswar,Eastern States,East,Retail
+CUST00250,Customer 00250,Dehradun,Delhi/NCR & North,North,Retail
+CUST00251,Customer 00251,Bengaluru,Southern States,South,Retail
+CUST00252,Customer 00252,Coimbatore,Southern States,South,Retail
+CUST00253,Customer 00253,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00254,Customer 00254,Ahmedabad,Western States,West,Retail
+CUST00255,Customer 00255,Ahmedabad,Western States,West,Retail
+CUST00256,Customer 00256,Chennai,Southern States,South,Small Business
+CUST00257,Customer 00257,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00258,Customer 00258,Jaipur,Delhi/NCR & North,North,Retail
+CUST00259,Customer 00259,Nagpur,Western States,West,Retail
+CUST00260,Customer 00260,Surat,Western States,West,Corporate
+CUST00261,Customer 00261,Patna,Eastern States,East,Retail
+CUST00262,Customer 00262,Coimbatore,Southern States,South,Retail
+CUST00263,Customer 00263,Delhi,Delhi/NCR & North,North,Retail
+CUST00264,Customer 00264,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00265,Customer 00265,Ahmedabad,Western States,West,Retail
+CUST00266,Customer 00266,Kochi,Southern States,South,Corporate
+CUST00267,Customer 00267,Delhi,Delhi/NCR & North,North,Corporate
+CUST00268,Customer 00268,Hyderabad,Southern States,South,Retail
+CUST00269,Customer 00269,Pune,Western States,West,Small Business
+CUST00270,Customer 00270,Guwahati,Eastern States,East,Small Business
+CUST00271,Customer 00271,Jaipur,Delhi/NCR & North,North,Retail
+CUST00272,Customer 00272,Pune,Western States,West,Retail
+CUST00273,Customer 00273,Delhi,Delhi/NCR & North,North,Retail
+CUST00274,Customer 00274,Hyderabad,Southern States,South,Retail
+CUST00275,Customer 00275,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST00276,Customer 00276,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00277,Customer 00277,Jaipur,Delhi/NCR & North,North,Retail
+CUST00278,Customer 00278,Chennai,Southern States,South,Corporate
+CUST00279,Customer 00279,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00280,Customer 00280,Kolkata,Eastern States,East,Small Business
+CUST00281,Customer 00281,Surat,Western States,West,Small Business
+CUST00282,Customer 00282,Pune,Western States,West,Retail
+CUST00283,Customer 00283,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00284,Customer 00284,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST00285,Customer 00285,Kochi,Southern States,South,Corporate
+CUST00286,Customer 00286,Jaipur,Delhi/NCR & North,North,Retail
+CUST00287,Customer 00287,Lucknow,Delhi/NCR & North,North,Retail
+CUST00288,Customer 00288,Nagpur,Western States,West,Retail
+CUST00289,Customer 00289,Jaipur,Delhi/NCR & North,North,Small Business
+CUST00290,Customer 00290,Ranchi,Eastern States,East,Retail
+CUST00291,Customer 00291,Guwahati,Eastern States,East,Corporate
+CUST00292,Customer 00292,Surat,Western States,West,Corporate
+CUST00293,Customer 00293,Bengaluru,Southern States,South,Retail
+CUST00294,Customer 00294,Jaipur,Delhi/NCR & North,North,Retail
+CUST00295,Customer 00295,Bhubaneswar,Eastern States,East,Retail
+CUST00296,Customer 00296,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00297,Customer 00297,Bhubaneswar,Eastern States,East,Retail
+CUST00298,Customer 00298,Bengaluru,Southern States,South,Retail
+CUST00299,Customer 00299,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00300,Customer 00300,Kolkata,Eastern States,East,Small Business
+CUST00301,Customer 00301,Pune,Western States,West,Corporate
+CUST00302,Customer 00302,Mumbai,Western States,West,Corporate
+CUST00303,Customer 00303,Patna,Eastern States,East,Corporate
+CUST00304,Customer 00304,Kolkata,Eastern States,East,Retail
+CUST00305,Customer 00305,Ranchi,Eastern States,East,Retail
+CUST00306,Customer 00306,Ahmedabad,Western States,West,Retail
+CUST00307,Customer 00307,Guwahati,Eastern States,East,Retail
+CUST00308,Customer 00308,Kochi,Southern States,South,Retail
+CUST00309,Customer 00309,Lucknow,Delhi/NCR & North,North,Retail
+CUST00310,Customer 00310,Coimbatore,Southern States,South,Retail
+CUST00311,Customer 00311,Guwahati,Eastern States,East,Retail
+CUST00312,Customer 00312,Ranchi,Eastern States,East,Retail
+CUST00313,Customer 00313,Hyderabad,Southern States,South,Retail
+CUST00314,Customer 00314,Surat,Western States,West,Small Business
+CUST00315,Customer 00315,Kochi,Southern States,South,Small Business
+CUST00316,Customer 00316,Kochi,Southern States,South,Retail
+CUST00317,Customer 00317,Surat,Western States,West,Retail
+CUST00318,Customer 00318,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00319,Customer 00319,Pune,Western States,West,Retail
+CUST00320,Customer 00320,Patna,Eastern States,East,Retail
+CUST00321,Customer 00321,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00322,Customer 00322,Ahmedabad,Western States,West,Small Business
+CUST00323,Customer 00323,Kochi,Southern States,South,Retail
+CUST00324,Customer 00324,Guwahati,Eastern States,East,Small Business
+CUST00325,Customer 00325,Mumbai,Western States,West,Retail
+CUST00326,Customer 00326,Coimbatore,Southern States,South,Retail
+CUST00327,Customer 00327,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00328,Customer 00328,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00329,Customer 00329,Bengaluru,Southern States,South,Corporate
+CUST00330,Customer 00330,Ranchi,Eastern States,East,Retail
+CUST00331,Customer 00331,Kochi,Southern States,South,corporate 
+CUST00332,Customer 00332,Bengaluru,Southern States,South,Retail
+CUST00333,Customer 00333,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00334,Customer 00334,Mumbai,Western States,West,Retail
+CUST00335,Customer 00335,Hyderabad,Southern States,South,Corporate
+CUST00336,Customer 00336,Hyderabad,Southern States,South,Retail
+CUST00337,Customer 00337,Ranchi,Eastern States,East,Small Business
+CUST00338,Customer 00338,Mumbai,Western States,West,Retail
+CUST00339,Customer 00339,Jaipur,Delhi/NCR & North,North,Small Business
+CUST00340,Customer 00340,Ahmedabad,Western States,West,Retail
+CUST00341,Customer 00341,Delhi,Delhi/NCR & North,North,Corporate
+CUST00342,Customer 00342,Surat,Western States,West,Corporate
+CUST00343,Customer 00343,Mumbai,Western States,West,Corporate
+CUST00344,Customer 00344,Nagpur,Western States,West,Small Business
+CUST00345,Customer 00345,Coimbatore,Southern States,South,Retail
+CUST00346,Customer 00346,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00347,Customer 00347,Coimbatore,Southern States,South,Retail
+CUST00348,Customer 00348,Pune,Western States,West,Corporate
+CUST00349,Customer 00349,Bhubaneswar,Eastern States,East,Small Business
+CUST00350,Customer 00350,Chandigarh,Delhi/NCR & North,North,corporate 
+CUST00351,Customer 00351,Lucknow,Delhi/NCR & North,North,Retail
+CUST00352,Customer 00352,Bhubaneswar,Eastern States,East,Retail
+CUST00353,Customer 00353,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST00354,Customer 00354,Ranchi,Eastern States,East,Corporate
+CUST00355,Customer 00355,Guwahati,Eastern States,East,Retail
+CUST00356,Customer 00356,Bengaluru,Southern States,South,Corporate
+CUST00357,Customer 00357,Mumbai,Western States,West,Corporate
+CUST00358,Customer 00358,Bhubaneswar,Eastern States,East,Retail
+CUST00359,Customer 00359,Dehradun,Delhi/NCR & North,North,Retail
+CUST00360,Customer 00360,Surat,Western States,West,Retail
+CUST00361,Customer 00361,Nagpur,Western States,West,Retail
+CUST00362,Customer 00362,Pune,Western States,West,Corporate
+CUST00363,Customer 00363,Guwahati,Eastern States,East,Retail
+CUST00364,Customer 00364,Lucknow,Delhi/NCR & North,North,Retail
+CUST00365,Customer 00365,Delhi,Delhi/NCR & North,North,Small Business
+CUST00366,Customer 00366,Coimbatore,Southern States,South,Corporate
+CUST00367,Customer 00367,Nagpur,Western States,West,Small Business
+CUST00368,Customer 00368,Bhubaneswar,Eastern States,East,Retail
+CUST00369,Customer 00369,Lucknow,Delhi/NCR & North,North,Retail
+CUST00370,Customer 00370,Delhi,Delhi/NCR & North,North,Retail
+CUST00371,Customer 00371,Coimbatore,Southern States,South,Small Business
+CUST00372,Customer 00372,Dehradun,Delhi/NCR & North,North,Retail
+CUST00373,Customer 00373,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00374,Customer 00374,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00375,Customer 00375,Pune,Western States,West,Corporate
+CUST00376,Customer 00376,Nagpur,Western States,West,Retail
+CUST00377,Customer 00377,Ranchi,Eastern States,East,Corporate
+CUST00378,Customer 00378,Kolkata,Eastern States,East,Corporate
+CUST00379,Customer 00379,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00380,Customer 00380,Surat,Western States,West,Corporate
+CUST00381,Customer 00381,Chennai,Southern States,South,Retail
+CUST00382,Customer 00382,Bhubaneswar,Eastern States,East,Retail
+CUST00383,Customer 00383,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00384,Customer 00384,Ranchi,Eastern States,East,Retail
+CUST00385,Customer 00385,Patna,Eastern States,East,Retail
+CUST00386,Customer 00386,Coimbatore,Southern States,South,Retail
+CUST00387,Customer 00387,Coimbatore,Southern States,South,Small Business
+CUST00388,Customer 00388,Coimbatore,Southern States,South,Retail
+CUST00389,Customer 00389,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00390,Customer 00390,Kolkata,Eastern States,East,Retail
+CUST00391,Customer 00391,Delhi,Delhi/NCR & North,North,Retail
+CUST00392,Customer 00392,Patna,Eastern States,East,Retail
+CUST00393,Customer 00393,Delhi,Delhi/NCR & North,North,Retail
+CUST00394,Customer 00394,Nagpur,Western States,West,Retail
+CUST00395,Customer 00395,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST00396,Customer 00396,Ahmedabad,Western States,West,Retail
+CUST00397,Customer 00397,Chennai,Southern States,South,Small Business
+CUST00398,Customer 00398,Nagpur,Western States,West,Small Business
+CUST00399,Customer 00399,Delhi,Delhi/NCR & North,North,Corporate
+CUST00400,Customer 00400,Kochi,Southern States,South,small business 
+CUST00401,Customer 00401,Pune,Western States,West,Retail
+CUST00402,Customer 00402,Coimbatore,Southern States,South,Retail
+CUST00403,Customer 00403,Ranchi,Eastern States,East,Retail
+CUST00404,Customer 00404,Surat,Western States,West,Small Business
+CUST00405,Customer 00405,Ranchi,Eastern States,East,Corporate
+CUST00406,Customer 00406,Surat,Western States,West,Corporate
+CUST00407,Customer 00407,Chennai,Southern States,South,Retail
+CUST00408,Customer 00408,Dehradun,Delhi/NCR & North,North,Retail
+CUST00409,Customer 00409,Delhi,Delhi/NCR & North,North,Retail
+CUST00410,Customer 00410,Kolkata,Eastern States,East,Small Business
+CUST00411,Customer 00411,Surat,Western States,West,Corporate
+CUST00412,Customer 00412,Kolkata,Eastern States,East,Retail
+CUST00413,Customer 00413,Ahmedabad,Western States,West,Small Business
+CUST00414,Customer 00414,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00415,Customer 00415,Bengaluru,Southern States,South,Retail
+CUST00416,Customer 00416,Hyderabad,Southern States,South,Corporate
+CUST00417,Customer 00417,Kolkata,Eastern States,East,Small Business
+CUST00418,Customer 00418,Ranchi,Eastern States,East,Small Business
+CUST00419,Customer 00419,Delhi,Delhi/NCR & North,North,Corporate
+CUST00420,Customer 00420,Kochi,Southern States,South,Retail
+CUST00421,Customer 00421,Hyderabad,Southern States,South,Retail
+CUST00422,Customer 00422,Ahmedabad,Western States,West,Corporate
+CUST00423,Customer 00423,,Delhi/NCR & North,North,Retail
+CUST00424,Customer 00424,Nagpur,Western States,West,Small Business
+CUST00425,Customer 00425,Surat,Western States,West,Corporate
+CUST00426,Customer 00426,Hyderabad,Southern States,South,Small Business
+CUST00427,Customer 00427,Ahmedabad,Western States,West,Small Business
+CUST00428,Customer 00428,Guwahati,Eastern States,East,Corporate
+CUST00429,Customer 00429,Pune,Western States,West,Retail
+CUST00430,Customer 00430,Guwahati,Eastern States,East,Small Business
+CUST00431,Customer 00431,Guwahati,Eastern States,East,Corporate
+CUST00432,Customer 00432,Ahmedabad,Western States,West,Small Business
+CUST00433,Customer 00433,Bengaluru,Southern States,South,Corporate
+CUST00434,Customer 00434,Coimbatore,Southern States,South,Retail
+CUST00435,Customer 00435,Ranchi,Eastern States,East,Small Business
+CUST00436,Customer 00436,Nagpur,Western States,West,Retail
+CUST00437,Customer 00437,Chennai,Southern States,South,Retail
+CUST00438,Customer 00438,Chennai,Southern States,South,Retail
+CUST00439,Customer 00439,Coimbatore,Southern States,South,Retail
+CUST00440,Customer 00440,Guwahati,Eastern States,East,Small Business
+CUST00441,Customer 00441,Ahmedabad,Western States,West,Small Business
+CUST00442,Customer 00442,Ahmedabad,Western States,West,Corporate
+CUST00443,Customer 00443,Ranchi,Eastern States,East,Retail
+CUST00444,Customer 00444,Ahmedabad,Western States,West,Corporate
+CUST00445,Customer 00445,Ranchi,Eastern States,East,Retail
+CUST00446,Customer 00446,Coimbatore,Southern States,South,Corporate
+CUST00447,Customer 00447,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00448,Customer 00448,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00449,Customer 00449,Hyderabad,Southern States,South,Retail
+CUST00450,Customer 00450,Dehradun,Delhi/NCR & North,North,Retail
+CUST00451,Customer 00451,Kolkata,Eastern States,East,Corporate
+CUST00452,Customer 00452,Patna,Eastern States,East,Retail
+CUST00453,Customer 00453,Delhi,Delhi/NCR & North,North,Retail
+CUST00454,Customer 00454,Dehradun,Delhi/NCR & North,North,Retail
+CUST00455,Customer 00455,Kolkata,Eastern States,East,Small Business
+CUST00456,Customer 00456,Dehradun,Delhi/NCR & North,North,Retail
+CUST00457,Customer 00457,Ahmedabad,Western States,West,Small Business
+CUST00458,Customer 00458,Kochi,Southern States,South,Corporate
+CUST00459,Customer 00459,Chennai,Southern States,South,Retail
+CUST00460,Customer 00460,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00461,Customer 00461,Kolkata,Eastern States,East,Retail
+CUST00462,Customer 00462,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00463,Customer 00463,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00464,Customer 00464,Jaipur,Delhi/NCR & North,North,Small Business
+CUST00465,Customer 00465,Chennai,Southern States,South,Retail
+CUST00466,Customer 00466,Hyderabad,Southern States,South,Retail
+CUST00467,Customer 00467,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00468,Customer 00468,Bengaluru,Southern States,South,Retail
+CUST00469,Customer 00469,Bengaluru,Southern States,South,Small Business
+CUST00470,Customer 00470,Delhi,Delhi/NCR & North,North,Small Business
+CUST00471,Customer 00471,Coimbatore,Southern States,South,Retail
+CUST00472,Customer 00472,Pune,Western States,West,Retail
+CUST00473,Customer 00473,Bengaluru,Southern States,South,Retail
+CUST00474,Customer 00474,Delhi,Delhi/NCR & North,North,Retail
+CUST00475,Customer 00475,Hyderabad,Southern States,South,Small Business
+CUST00476,Customer 00476,Pune,Western States,West,Retail
+CUST00477,Customer 00477,Surat,Western States,West,Retail
+CUST00478,Customer 00478,Nagpur,Western States,West,Retail
+CUST00479,Customer 00479,Jaipur,Delhi/NCR & North,North,Retail
+CUST00480,Customer 00480,Jaipur,Delhi/NCR & North,North,Retail
+CUST00481,Customer 00481,Nagpur,Western States,West,Retail
+CUST00482,Customer 00482,Bengaluru,Southern States,South,Retail
+CUST00483,Customer 00483,Ranchi,Eastern States,East,Retail
+CUST00484,Customer 00484,Pune,Western States,West,Retail
+CUST00485,Customer 00485,Mumbai,Western States,West,Retail
+CUST00486,Customer 00486,Kochi,Southern States,South,Retail
+CUST00487,Customer 00487,Guwahati,Eastern States,East,Small Business
+CUST00488,Customer 00488,Lucknow,Delhi/NCR & North,North,Retail
+CUST00489,Customer 00489,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00490,Customer 00490,Jaipur,Delhi/NCR & North,North,Retail
+CUST00491,Customer 00491,Jaipur,Delhi/NCR & North,North,Retail
+CUST00492,Customer 00492,Nagpur,Western States,West,Retail
+CUST00493,Customer 00493,Dehradun,Delhi/NCR & North,North,Retail
+CUST00494,Customer 00494,Hyderabad,Southern States,South,Retail
+CUST00495,Customer 00495,Pune,Western States,West,Small Business
+CUST00496,Customer 00496,Mumbai,Western States,West,Retail
+CUST00497,Customer 00497,Coimbatore,Southern States,South,Retail
+CUST00498,Customer 00498,Ahmedabad,Western States,West,Retail
+CUST00499,Customer 00499,Bhubaneswar,Eastern States,East,Retail
+CUST00500,Customer 00500,Bengaluru,Southern States,South,Corporate
+CUST00501,Customer 00501,Guwahati,Eastern States,East,Retail
+CUST00502,Customer 00502,Kolkata,Eastern States,East,Retail
+CUST00503,Customer 00503,Nagpur,Western States,West,Corporate
+CUST00504,Customer 00504,Nagpur,Western States,West,Retail
+CUST00505,Customer 00505,Delhi,Delhi/NCR & North,North,Small Business
+CUST00506,Customer 00506,Ranchi,Eastern States,East,Retail
+CUST00507,Customer 00507,Chennai,Southern States,South,retail 
+CUST00508,Customer 00508,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00509,Customer 00509,Bengaluru,Southern States,South,Small Business
+CUST00510,Customer 00510,Bhubaneswar,Eastern States,East,Corporate
+CUST00511,Customer 00511,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00512,Customer 00512,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00513,Customer 00513,Delhi,Delhi/NCR & North,North,Retail
+CUST00514,Customer 00514,Kochi,Southern States,South,Retail
+CUST00515,Customer 00515,Bhubaneswar,Eastern States,East,Retail
+CUST00516,Customer 00516,Delhi,Delhi/NCR & North,North,Retail
+CUST00517,Customer 00517,Patna,Eastern States,East,Small Business
+CUST00518,Customer 00518,Coimbatore,Southern States,South,Corporate
+CUST00519,Customer 00519,Patna,Eastern States,East,Retail
+CUST00520,Customer 00520,Chennai,Southern States,South,Small Business
+CUST00521,Customer 00521,Mumbai,Western States,West,Corporate
+CUST00522,Customer 00522,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00523,Customer 00523,Dehradun,Delhi/NCR & North,North,Retail
+CUST00524,Customer 00524,Delhi,Delhi/NCR & North,North,Retail
+CUST00525,Customer 00525,Pune,Western States,West,Corporate
+CUST00526,Customer 00526,,Delhi/NCR & North,North,retail 
+CUST00527,Customer 00527,Delhi,Delhi/NCR & North,North,Corporate
+CUST00528,Customer 00528,Mumbai,Western States,West,Corporate
+CUST00529,Customer 00529,Kolkata,Eastern States,East,Retail
+CUST00530,Customer 00530,Surat,Western States,West,Retail
+CUST00531,Customer 00531,Bhubaneswar,Eastern States,East,Retail
+CUST00532,Customer 00532,Mumbai,Western States,West,Retail
+CUST00533,Customer 00533,Kochi,Southern States,South,Corporate
+CUST00534,Customer 00534,Delhi,Delhi/NCR & North,North,Retail
+CUST00535,Customer 00535,Kochi,Southern States,South,Retail
+CUST00536,Customer 00536,Surat,Western States,West,Small Business
+CUST00537,Customer 00537,Pune,Western States,West,Retail
+CUST00538,Customer 00538,Kochi,Southern States,South,Retail
+CUST00539,Customer 00539,Patna,Eastern States,East,Retail
+CUST00540,Customer 00540,Bengaluru,Southern States,South,Retail
+CUST00541,Customer 00541,Chennai,Southern States,South,Small Business
+CUST00542,Customer 00542,Lucknow,Delhi/NCR & North,North,Retail
+CUST00543,Customer 00543,Kolkata,Eastern States,East,Corporate
+CUST00544,Customer 00544,Mumbai,Western States,West,Corporate
+CUST00545,Customer 00545,Guwahati,Eastern States,East,Retail
+CUST00546,Customer 00546,Delhi,Delhi/NCR & North,North,Corporate
+CUST00547,Customer 00547,Coimbatore,Southern States,South,Retail
+CUST00548,Customer 00548,Hyderabad,Southern States,South,Corporate
+CUST00549,Customer 00549,Hyderabad,Southern States,South,Retail
+CUST00550,Customer 00550,Ahmedabad,Western States,West,Small Business
+CUST00551,Customer 00551,Pune,Western States,West,Small Business
+CUST00552,Customer 00552,Lucknow,Delhi/NCR & North,North,Retail
+CUST00553,Customer 00553,Mumbai,Western States,West,Retail
+CUST00554,Customer 00554,Mumbai,Western States,West,Retail
+CUST00555,Customer 00555,Ranchi,Eastern States,East,Small Business
+CUST00556,Customer 00556,Coimbatore,Southern States,South,Retail
+CUST00557,Customer 00557,Patna,Eastern States,East,Retail
+CUST00558,Customer 00558,Ahmedabad,Western States,West,Retail
+CUST00559,Customer 00559,Hyderabad,Southern States,South,Retail
+CUST00560,Customer 00560,Nagpur,Western States,West,Retail
+CUST00561,Customer 00561,Delhi,Delhi/NCR & North,North,Small Business
+CUST00562,Customer 00562,Chennai,Southern States,South,Corporate
+CUST00563,Customer 00563,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00564,Customer 00564,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00565,Customer 00565,Dehradun,Delhi/NCR & North,North,Retail
+CUST00566,Customer 00566,Ahmedabad,Western States,West,Retail
+CUST00567,Customer 00567,Hyderabad,Southern States,South,Retail
+CUST00568,Customer 00568,Pune,Western States,West,Retail
+CUST00569,Customer 00569,Pune,Western States,West,Corporate
+CUST00570,Customer 00570,Hyderabad,Southern States,South,Retail
+CUST00571,Customer 00571,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00572,Customer 00572,Kochi,Southern States,South,Retail
+CUST00573,Customer 00573,Guwahati,Eastern States,East,Corporate
+CUST00574,Customer 00574,Ahmedabad,Western States,West,Retail
+CUST00575,Customer 00575,Kochi,Southern States,South,Retail
+CUST00576,Customer 00576,Surat,Western States,West,Retail
+CUST00577,Customer 00577,Patna,Eastern States,East,Retail
+CUST00578,Customer 00578,Mumbai,Western States,West,Retail
+CUST00579,Customer 00579,Ranchi,Eastern States,East,Corporate
+CUST00580,Customer 00580,Kochi,Southern States,South,Corporate
+CUST00581,Customer 00581,Coimbatore,Southern States,South,Retail
+CUST00582,Customer 00582,Ahmedabad,Western States,West,Small Business
+CUST00583,Customer 00583,Pune,Western States,West,Retail
+CUST00584,Customer 00584,Nagpur,Western States,West,Corporate
+CUST00585,Customer 00585,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00586,Customer 00586,Mumbai,Western States,West,Small Business
+CUST00587,Customer 00587,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00588,Customer 00588,Jaipur,Delhi/NCR & North,North,Retail
+CUST00589,Customer 00589,Mumbai,Western States,West,Corporate
+CUST00590,Customer 00590,Ranchi,Eastern States,East,Corporate
+CUST00591,Customer 00591,Surat,Western States,West,Retail
+CUST00592,Customer 00592,Kochi,Southern States,South,Small Business
+CUST00593,Customer 00593,Pune,Western States,West,Retail
+CUST00594,Customer 00594,Guwahati,Eastern States,East,Retail
+CUST00595,Customer 00595,Lucknow,Delhi/NCR & North,North,Retail
+CUST00596,Customer 00596,Ahmedabad,Western States,West,Retail
+CUST00597,Customer 00597,Chennai,Southern States,South,Retail
+CUST00598,Customer 00598,Chennai,Southern States,South,Small Business
+CUST00599,Customer 00599,Dehradun,Delhi/NCR & North,North,Retail
+CUST00600,Customer 00600,Ranchi,Eastern States,East,Corporate
+CUST00601,Customer 00601,Bengaluru,Southern States,South,retail 
+CUST00602,Customer 00602,Surat,Western States,West,Small Business
+CUST00603,Customer 00603,Chennai,Southern States,South,Retail
+CUST00604,Customer 00604,Bengaluru,Southern States,South,Small Business
+CUST00605,Customer 00605,Hyderabad,Southern States,South,Retail
+CUST00606,Customer 00606,Ranchi,Eastern States,East,Corporate
+CUST00607,Customer 00607,Nagpur,Western States,West,Retail
+CUST00608,Customer 00608,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00609,Customer 00609,Nagpur,Western States,West,Retail
+CUST00610,Customer 00610,Ranchi,Eastern States,East,Retail
+CUST00611,Customer 00611,Hyderabad,Southern States,South,Retail
+CUST00612,Customer 00612,Kolkata,Eastern States,East,Corporate
+CUST00613,Customer 00613,Surat,Western States,West,Retail
+CUST00614,Customer 00614,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00615,Customer 00615,Kolkata,Eastern States,East,Small Business
+CUST00616,Customer 00616,Mumbai,Western States,West,Retail
+CUST00617,Customer 00617,Bhubaneswar,Eastern States,East,Retail
+CUST00618,Customer 00618,,Southern States,South,Retail
+CUST00619,Customer 00619,Kochi,Southern States,South,Retail
+CUST00620,Customer 00620,Lucknow,Delhi/NCR & North,North,Retail
+CUST00621,Customer 00621,Guwahati,Eastern States,East,Retail
+CUST00622,Customer 00622,Patna,Eastern States,East,Retail
+CUST00623,Customer 00623,Kochi,Southern States,South,Retail
+CUST00624,Customer 00624,Dehradun,Delhi/NCR & North,North,Retail
+CUST00625,Customer 00625,Pune,Western States,West,Small Business
+CUST00626,Customer 00626,Dehradun,Delhi/NCR & North,North,Retail
+CUST00627,Customer 00627,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00628,Customer 00628,Pune,Western States,West,Corporate
+CUST00629,Customer 00629,Bhubaneswar,Eastern States,East,Corporate
+CUST00630,Customer 00630,Lucknow,Delhi/NCR & North,North,Retail
+CUST00631,Customer 00631,Surat,Western States,West,Retail
+CUST00632,Customer 00632,Hyderabad,Southern States,South,Retail
+CUST00633,Customer 00633,Kochi,Southern States,South,Small Business
+CUST00634,Customer 00634,,Eastern States,East,Retail
+CUST00635,Customer 00635,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST00636,Customer 00636,Coimbatore,Southern States,South,Corporate
+CUST00637,Customer 00637,,Delhi/NCR & North,North,Retail
+CUST00638,Customer 00638,Guwahati,Eastern States,East,Corporate
+CUST00639,Customer 00639,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00640,Customer 00640,Kolkata,Eastern States,East,Retail
+CUST00641,Customer 00641,Pune,Western States,West,Small Business
+CUST00642,Customer 00642,Nagpur,Western States,West,Retail
+CUST00643,Customer 00643,Nagpur,Western States,West,Retail
+CUST00644,Customer 00644,Ahmedabad,Western States,West,Corporate
+CUST00645,Customer 00645,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00646,Customer 00646,Bhubaneswar,Eastern States,East,Retail
+CUST00647,Customer 00647,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00648,Customer 00648,Ahmedabad,Western States,West,Corporate
+CUST00649,Customer 00649,Ranchi,Eastern States,East,Retail
+CUST00650,Customer 00650,Pune,Western States,West,Corporate
+CUST00651,Customer 00651,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00652,Customer 00652,Coimbatore,Southern States,South,Retail
+CUST00653,Customer 00653,Kolkata,Eastern States,East,Corporate
+CUST00654,Customer 00654,Ranchi,Eastern States,East,Corporate
+CUST00655,Customer 00655,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00656,Customer 00656,Kolkata,Eastern States,East,Corporate
+CUST00657,Customer 00657,Guwahati,Eastern States,East,Retail
+CUST00658,Customer 00658,Guwahati,Eastern States,East,Retail
+CUST00659,Customer 00659,Chennai,Southern States,South,Retail
+CUST00660,Customer 00660,Nagpur,Western States,West,Small Business
+CUST00661,Customer 00661,Patna,Eastern States,East,Corporate
+CUST00662,Customer 00662,Bhubaneswar,Eastern States,East,Retail
+CUST00663,Customer 00663,Coimbatore,Southern States,South,Small Business
+CUST00664,Customer 00664,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00665,Customer 00665,Mumbai,Western States,West,Corporate
+CUST00666,Customer 00666,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00667,Customer 00667,Coimbatore,Southern States,South,Retail
+CUST00668,Customer 00668,Jaipur,Delhi/NCR & North,North,Small Business
+CUST00669,Customer 00669,Kochi,Southern States,South,Small Business
+CUST00670,Customer 00670,Ranchi,Eastern States,East,Corporate
+CUST00671,Customer 00671,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00672,Customer 00672,Delhi,Delhi/NCR & North,North,Retail
+CUST00673,Customer 00673,Bhubaneswar,Eastern States,East,Retail
+CUST00674,Customer 00674,Ahmedabad,Western States,West,Corporate
+CUST00675,Customer 00675,Bengaluru,Southern States,South,Retail
+CUST00676,Customer 00676,Mumbai,Western States,West,Small Business
+CUST00677,Customer 00677,Bengaluru,Southern States,South,Retail
+CUST00678,Customer 00678,Coimbatore,Southern States,South,Corporate
+CUST00679,Customer 00679,Coimbatore,Southern States,South,retail 
+CUST00680,Customer 00680,Kochi,Southern States,South,Small Business
+CUST00681,Customer 00681,Jaipur,Delhi/NCR & North,North,Retail
+CUST00682,Customer 00682,Surat,Western States,West,Retail
+CUST00683,Customer 00683,Chennai,Southern States,South,Corporate
+CUST00684,Customer 00684,Ahmedabad,Western States,West,Retail
+CUST00685,Customer 00685,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00686,Customer 00686,Pune,Western States,West,Corporate
+CUST00687,Customer 00687,Kochi,Southern States,South,Retail
+CUST00688,Customer 00688,Guwahati,Eastern States,East,Corporate
+CUST00689,Customer 00689,Bhubaneswar,Eastern States,East,Retail
+CUST00690,Customer 00690,Guwahati,Eastern States,East,Retail
+CUST00691,Customer 00691,Ahmedabad,Western States,West,Corporate
+CUST00692,Customer 00692,Chennai,Southern States,South,Retail
+CUST00693,Customer 00693,Nagpur,Western States,West,Corporate
+CUST00694,Customer 00694,Kochi,Southern States,South,Retail
+CUST00695,Customer 00695,Chennai,Southern States,South,Small Business
+CUST00696,Customer 00696,Bengaluru,Southern States,South,Retail
+CUST00697,Customer 00697,Kolkata,Eastern States,East,Retail
+CUST00698,Customer 00698,Patna,Eastern States,East,Corporate
+CUST00699,Customer 00699,Hyderabad,Southern States,South,Retail
+CUST00700,Customer 00700,Ahmedabad,Western States,West,Small Business
+CUST00701,Customer 00701,Guwahati,Eastern States,East,Retail
+CUST00702,Customer 00702,Guwahati,Eastern States,East,Retail
+CUST00703,Customer 00703,Chennai,Southern States,South,Retail
+CUST00704,Customer 00704,Bhubaneswar,Eastern States,East,Retail
+CUST00705,Customer 00705,Delhi,Delhi/NCR & North,North,Corporate
+CUST00706,Customer 00706,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00707,Customer 00707,Hyderabad,Southern States,South,Small Business
+CUST00708,Customer 00708,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00709,Customer 00709,Chennai,Southern States,South,Retail
+CUST00710,Customer 00710,Pune,Western States,West,Retail
+CUST00711,Customer 00711,Lucknow,Delhi/NCR & North,North,Retail
+CUST00712,Customer 00712,Dehradun,Delhi/NCR & North,North,Retail
+CUST00713,Customer 00713,Bhubaneswar,Eastern States,East,Corporate
+CUST00714,Customer 00714,Kolkata,Eastern States,East,Small Business
+CUST00715,Customer 00715,Chennai,Southern States,South,Retail
+CUST00716,Customer 00716,Surat,Western States,West,corporate 
+CUST00717,Customer 00717,Chennai,Southern States,South,Corporate
+CUST00718,Customer 00718,Coimbatore,Southern States,South,Retail
+CUST00719,Customer 00719,Hyderabad,Southern States,South,Retail
+CUST00720,Customer 00720,Kolkata,Eastern States,East,Retail
+CUST00721,Customer 00721,Chennai,Southern States,South,Retail
+CUST00722,Customer 00722,Surat,Western States,West,Small Business
+CUST00723,Customer 00723,Pune,Western States,West,Retail
+CUST00724,Customer 00724,Coimbatore,Southern States,South,Retail
+CUST00725,Customer 00725,Guwahati,Eastern States,East,Retail
+CUST00726,Customer 00726,Surat,Western States,West,Corporate
+CUST00727,Customer 00727,Delhi,Delhi/NCR & North,North,Retail
+CUST00728,Customer 00728,Lucknow,Delhi/NCR & North,North,Retail
+CUST00729,Customer 00729,Bengaluru,Southern States,South,Retail
+CUST00730,Customer 00730,Ranchi,Eastern States,East,Retail
+CUST00731,Customer 00731,Lucknow,Delhi/NCR & North,North,Retail
+CUST00732,Customer 00732,Chennai,Southern States,South,Corporate
+CUST00733,Customer 00733,Kochi,Southern States,South,Corporate
+CUST00734,Customer 00734,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00735,Customer 00735,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00736,Customer 00736,Kochi,Southern States,South,Retail
+CUST00737,Customer 00737,Nagpur,Western States,West,Corporate
+CUST00738,Customer 00738,Bengaluru,Southern States,South,Retail
+CUST00739,Customer 00739,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00740,Customer 00740,Bhubaneswar,Eastern States,East,Retail
+CUST00741,Customer 00741,Bengaluru,Southern States,South,Retail
+CUST00742,Customer 00742,Chennai,Southern States,South,Retail
+CUST00743,Customer 00743,Coimbatore,Southern States,South,Retail
+CUST00744,Customer 00744,Nagpur,Western States,West,Retail
+CUST00745,Customer 00745,Dehradun,Delhi/NCR & North,North,Retail
+CUST00746,Customer 00746,Chennai,Southern States,South,Retail
+CUST00747,Customer 00747,Kochi,Southern States,South,Small Business
+CUST00748,Customer 00748,Chennai,Southern States,South,Retail
+CUST00749,Customer 00749,Kochi,Southern States,South,Small Business
+CUST00750,Customer 00750,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00751,Customer 00751,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00752,Customer 00752,Guwahati,Eastern States,East,Corporate
+CUST00753,Customer 00753,Lucknow,Delhi/NCR & North,North,Retail
+CUST00754,Customer 00754,Hyderabad,Southern States,South,Corporate
+CUST00755,Customer 00755,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST00756,Customer 00756,Ahmedabad,Western States,West,Retail
+CUST00757,Customer 00757,Dehradun,Delhi/NCR & North,North,Retail
+CUST00758,Customer 00758,Kolkata,Eastern States,East,Retail
+CUST00759,Customer 00759,Bengaluru,Southern States,South,Small Business
+CUST00760,Customer 00760,Patna,Eastern States,East,Retail
+CUST00761,Customer 00761,Kolkata,Eastern States,East,Retail
+CUST00762,Customer 00762,Bhubaneswar,Eastern States,East,Small Business
+CUST00763,Customer 00763,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00764,Customer 00764,Surat,Western States,West,Retail
+CUST00765,Customer 00765,Bhubaneswar,Eastern States,East,Retail
+CUST00766,Customer 00766,Nagpur,Western States,West,Retail
+CUST00767,Customer 00767,Chennai,Southern States,South,Retail
+CUST00768,Customer 00768,Ranchi,Eastern States,East,Small Business
+CUST00769,Customer 00769,Kolkata,Eastern States,East,Small Business
+CUST00770,Customer 00770,Lucknow,Delhi/NCR & North,North,Retail
+CUST00771,Customer 00771,Jaipur,Delhi/NCR & North,North,Retail
+CUST00772,Customer 00772,Coimbatore,Southern States,South,Corporate
+CUST00773,Customer 00773,Pune,Western States,West,Small Business
+CUST00774,Customer 00774,Delhi,Delhi/NCR & North,North,Small Business
+CUST00775,Customer 00775,Hyderabad,Southern States,South,Retail
+CUST00776,Customer 00776,Chennai,Southern States,South,Retail
+CUST00777,Customer 00777,Guwahati,Eastern States,East,Corporate
+CUST00778,Customer 00778,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST00779,Customer 00779,Mumbai,Western States,West,Retail
+CUST00780,Customer 00780,Guwahati,Eastern States,East,Retail
+CUST00781,Customer 00781,Ahmedabad,Western States,West,Retail
+CUST00782,Customer 00782,,Delhi/NCR & North,North,Retail
+CUST00783,Customer 00783,Bhubaneswar,Eastern States,East,Retail
+CUST00784,Customer 00784,Guwahati,Eastern States,East,Small Business
+CUST00785,Customer 00785,Kolkata,Eastern States,East,Corporate
+CUST00786,Customer 00786,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00787,Customer 00787,Jaipur,Delhi/NCR & North,North,Retail
+CUST00788,Customer 00788,Jaipur,Delhi/NCR & North,North,Retail
+CUST00789,Customer 00789,Patna,Eastern States,East,Corporate
+CUST00790,Customer 00790,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00791,Customer 00791,Jaipur,Delhi/NCR & North,North,Retail
+CUST00792,Customer 00792,Hyderabad,Southern States,South,Retail
+CUST00793,Customer 00793,Kochi,Southern States,South,Retail
+CUST00794,Customer 00794,Hyderabad,Southern States,South,Retail
+CUST00795,Customer 00795,Surat,Western States,West,Corporate
+CUST00796,Customer 00796,Pune,Western States,West,Corporate
+CUST00797,Customer 00797,Kochi,Southern States,South,Retail
+CUST00798,Customer 00798,Bengaluru,Southern States,South,Retail
+CUST00799,Customer 00799,Bengaluru,Southern States,South,Corporate
+CUST00800,Customer 00800,Nagpur,Western States,West,Retail
+CUST00801,Customer 00801,Pune,Western States,West,Retail
+CUST00802,Customer 00802,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00803,Customer 00803,Kolkata,Eastern States,East,Small Business
+CUST00804,Customer 00804,Kochi,Southern States,South,Retail
+CUST00805,Customer 00805,Delhi,Delhi/NCR & North,North,retail 
+CUST00806,Customer 00806,Lucknow,Delhi/NCR & North,North,Retail
+CUST00807,Customer 00807,Patna,Eastern States,East,Retail
+CUST00808,Customer 00808,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00809,Customer 00809,Hyderabad,Southern States,South,Retail
+CUST00810,Customer 00810,Coimbatore,Southern States,South,Retail
+CUST00811,Customer 00811,Ahmedabad,Western States,West,Corporate
+CUST00812,Customer 00812,Nagpur,Western States,West,Retail
+CUST00813,Customer 00813,Ranchi,Eastern States,East,Retail
+CUST00814,Customer 00814,Lucknow,Delhi/NCR & North,North,Retail
+CUST00815,Customer 00815,Ahmedabad,Western States,West,Small Business
+CUST00816,Customer 00816,Surat,Western States,West,Retail
+CUST00817,Customer 00817,Kochi,Southern States,South,Small Business
+CUST00818,Customer 00818,Chennai,Southern States,South,Corporate
+CUST00819,Customer 00819,Mumbai,Western States,West,Retail
+CUST00820,Customer 00820,Ahmedabad,Western States,West,Retail
+CUST00821,Customer 00821,Ahmedabad,Western States,West,Corporate
+CUST00822,Customer 00822,Kochi,Southern States,South,Retail
+CUST00823,Customer 00823,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00824,Customer 00824,Mumbai,Western States,West,Retail
+CUST00825,Customer 00825,Nagpur,Western States,West,Corporate
+CUST00826,Customer 00826,Chennai,Southern States,South,Retail
+CUST00827,Customer 00827,Pune,Western States,West,Small Business
+CUST00828,Customer 00828,Hyderabad,Southern States,South,Small Business
+CUST00829,Customer 00829,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00830,Customer 00830,Pune,Western States,West,Corporate
+CUST00831,Customer 00831,Kochi,Southern States,South,Retail
+CUST00832,Customer 00832,Nagpur,Western States,West,Retail
+CUST00833,Customer 00833,Surat,Western States,West,Retail
+CUST00834,Customer 00834,Chennai,Southern States,South,Retail
+CUST00835,Customer 00835,Hyderabad,Southern States,South,Retail
+CUST00836,Customer 00836,Pune,Western States,West,Retail
+CUST00837,Customer 00837,Delhi,Delhi/NCR & North,North,Retail
+CUST00838,Customer 00838,Ahmedabad,Western States,West,Retail
+CUST00839,Customer 00839,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00840,Customer 00840,Coimbatore,Southern States,South,Corporate
+CUST00841,Customer 00841,Dehradun,Delhi/NCR & North,North,Retail
+CUST00842,Customer 00842,Delhi,Delhi/NCR & North,North,Retail
+CUST00843,Customer 00843,Ranchi,Eastern States,East,Retail
+CUST00844,Customer 00844,Mumbai,Western States,West,Retail
+CUST00845,Customer 00845,Ahmedabad,Western States,West,Retail
+CUST00846,Customer 00846,Lucknow,Delhi/NCR & North,North,Retail
+CUST00847,Customer 00847,Guwahati,Eastern States,East,Small Business
+CUST00848,Customer 00848,Bhubaneswar,Eastern States,East,Retail
+CUST00849,Customer 00849,Jaipur,Delhi/NCR & North,North,Small Business
+CUST00850,Customer 00850,Guwahati,Eastern States,East,Corporate
+CUST00851,Customer 00851,Patna,Eastern States,East,Retail
+CUST00852,Customer 00852,Surat,Western States,West,Retail
+CUST00853,Customer 00853,Coimbatore,Southern States,South,Corporate
+CUST00854,Customer 00854,Mumbai,Western States,West,Retail
+CUST00855,Customer 00855,Guwahati,Eastern States,East,Retail
+CUST00856,Customer 00856,Mumbai,Western States,West,Small Business
+CUST00857,Customer 00857,Ahmedabad,Western States,West,Retail
+CUST00858,Customer 00858,Pune,Western States,West,Retail
+CUST00859,Customer 00859,Hyderabad,Southern States,South,Retail
+CUST00860,Customer 00860,Ranchi,Eastern States,East,Corporate
+CUST00861,Customer 00861,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00862,Customer 00862,Lucknow,Delhi/NCR & North,North,Retail
+CUST00863,Customer 00863,Ahmedabad,Western States,West,Retail
+CUST00864,Customer 00864,Ahmedabad,Western States,West,Small Business
+CUST00865,Customer 00865,Ranchi,Eastern States,East,Small Business
+CUST00866,Customer 00866,Delhi,Delhi/NCR & North,North,Small Business
+CUST00867,Customer 00867,,Eastern States,East,Small Business
+CUST00868,Customer 00868,Dehradun,Delhi/NCR & North,North,Retail
+CUST00869,Customer 00869,Jaipur,Delhi/NCR & North,North,Retail
+CUST00870,Customer 00870,Ahmedabad,Western States,West,Retail
+CUST00871,Customer 00871,Pune,Western States,West,Corporate
+CUST00872,Customer 00872,Ahmedabad,Western States,West,Retail
+CUST00873,Customer 00873,Dehradun,Delhi/NCR & North,North,Corporate
+CUST00874,Customer 00874,Nagpur,Western States,West,Retail
+CUST00875,Customer 00875,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00876,Customer 00876,Chennai,Southern States,South,Retail
+CUST00877,Customer 00877,Ahmedabad,Western States,West,Small Business
+CUST00878,Customer 00878,Lucknow,Delhi/NCR & North,North,Corporate
+CUST00879,Customer 00879,Bhubaneswar,Eastern States,East,Small Business
+CUST00880,Customer 00880,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00881,Customer 00881,Hyderabad,Southern States,South,Corporate
+CUST00882,Customer 00882,Ahmedabad,Western States,West,Corporate
+CUST00883,Customer 00883,Kochi,Southern States,South,Retail
+CUST00884,Customer 00884,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00885,Customer 00885,Mumbai,Western States,West,Corporate
+CUST00886,Customer 00886,Pune,Western States,West,Retail
+CUST00887,Customer 00887,Kochi,Southern States,South,Retail
+CUST00888,Customer 00888,Ahmedabad,Western States,West,Retail
+CUST00889,Customer 00889,Nagpur,Western States,West,Corporate
+CUST00890,Customer 00890,Dehradun,Delhi/NCR & North,North,Retail
+CUST00891,Customer 00891,Guwahati,Eastern States,East,Retail
+CUST00892,Customer 00892,Jaipur,Delhi/NCR & North,North,Retail
+CUST00893,Customer 00893,Mumbai,Western States,West,Retail
+CUST00894,Customer 00894,Pune,Western States,West,Retail
+CUST00895,Customer 00895,Kochi,Southern States,South,Retail
+CUST00896,Customer 00896,Kochi,Southern States,South,Small Business
+CUST00897,Customer 00897,Coimbatore,Southern States,South,Retail
+CUST00898,Customer 00898,Bengaluru,Southern States,South,Retail
+CUST00899,Customer 00899,Mumbai,Western States,West,Small Business
+CUST00900,Customer 00900,,Southern States,South,Retail
+CUST00901,Customer 00901,Mumbai,Western States,West,Small Business
+CUST00902,Customer 00902,Ahmedabad,Western States,West,Small Business
+CUST00903,Customer 00903,Hyderabad,Southern States,South,Retail
+CUST00904,Customer 00904,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00905,Customer 00905,Ahmedabad,Western States,West,Retail
+CUST00906,Customer 00906,Patna,Eastern States,East,Small Business
+CUST00907,Customer 00907,Dehradun,Delhi/NCR & North,North,Retail
+CUST00908,Customer 00908,Nagpur,Western States,West,Corporate
+CUST00909,Customer 00909,Chennai,Southern States,South,Retail
+CUST00910,Customer 00910,Guwahati,Eastern States,East,Retail
+CUST00911,Customer 00911,Kochi,Southern States,South,Retail
+CUST00912,Customer 00912,Nagpur,Western States,West,Retail
+CUST00913,Customer 00913,Pune,Western States,West,Retail
+CUST00914,Customer 00914,Jaipur,Delhi/NCR & North,North,Retail
+CUST00915,Customer 00915,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST00916,Customer 00916,Patna,Eastern States,East,Corporate
+CUST00917,Customer 00917,Nagpur,Western States,West,Retail
+CUST00918,Customer 00918,,Southern States,South,Retail
+CUST00919,Customer 00919,Bhubaneswar,Eastern States,East,Retail
+CUST00920,Customer 00920,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00921,Customer 00921,Guwahati,Eastern States,East,Retail
+CUST00922,Customer 00922,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00923,Customer 00923,Bengaluru,Southern States,South,Small Business
+CUST00924,Customer 00924,Jaipur,Delhi/NCR & North,North,Retail
+CUST00925,Customer 00925,Ranchi,Eastern States,East,Retail
+CUST00926,Customer 00926,Patna,Eastern States,East,Small Business
+CUST00927,Customer 00927,Jaipur,Delhi/NCR & North,North,Retail
+CUST00928,Customer 00928,Ahmedabad,Western States,West,Retail
+CUST00929,Customer 00929,Kochi,Southern States,South,Corporate
+CUST00930,Customer 00930,Mumbai,Western States,West,Corporate
+CUST00931,Customer 00931,Dehradun,Delhi/NCR & North,North,Small Business
+CUST00932,Customer 00932,Delhi,Delhi/NCR & North,North,Small Business
+CUST00933,Customer 00933,Chennai,Southern States,South,Corporate
+CUST00934,Customer 00934,Kochi,Southern States,South,Retail
+CUST00935,Customer 00935,Bengaluru,Southern States,South,Retail
+CUST00936,Customer 00936,Coimbatore,Southern States,South,Small Business
+CUST00937,Customer 00937,Coimbatore,Southern States,South,Retail
+CUST00938,Customer 00938,Mumbai,Western States,West,Corporate
+CUST00939,Customer 00939,Patna,Eastern States,East,Retail
+CUST00940,Customer 00940,Jaipur,Delhi/NCR & North,North,Retail
+CUST00941,Customer 00941,Mumbai,Western States,West,Corporate
+CUST00942,Customer 00942,Ahmedabad,Western States,West,Corporate
+CUST00943,Customer 00943,Mumbai,Western States,West,Retail
+CUST00944,Customer 00944,Guwahati,Eastern States,East,Small Business
+CUST00945,Customer 00945,Chennai,Southern States,South,Retail
+CUST00946,Customer 00946,Coimbatore,Southern States,South,Corporate
+CUST00947,Customer 00947,Pune,Western States,West,Retail
+CUST00948,Customer 00948,Nagpur,Western States,West,Small Business
+CUST00949,Customer 00949,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00950,Customer 00950,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00951,Customer 00951,Ahmedabad,Western States,West,Retail
+CUST00952,Customer 00952,Bengaluru,Southern States,South,Retail
+CUST00953,Customer 00953,Bhubaneswar,Eastern States,East,retail 
+CUST00954,Customer 00954,Jaipur,Delhi/NCR & North,North,Small Business
+CUST00955,Customer 00955,Surat,Western States,West,Retail
+CUST00956,Customer 00956,Hyderabad,Southern States,South,Corporate
+CUST00957,Customer 00957,Ahmedabad,Western States,West,Retail
+CUST00958,Customer 00958,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00959,Customer 00959,Delhi,Delhi/NCR & North,North,Retail
+CUST00960,Customer 00960,Delhi,Delhi/NCR & North,North,Retail
+CUST00961,Customer 00961,Patna,Eastern States,East,Retail
+CUST00962,Customer 00962,Chennai,Southern States,South,Corporate
+CUST00963,Customer 00963,Mumbai,Western States,West,Retail
+CUST00964,Customer 00964,Ahmedabad,Western States,West,Corporate
+CUST00965,Customer 00965,Kochi,Southern States,South,Retail
+CUST00966,Customer 00966,Mumbai,Western States,West,Retail
+CUST00967,Customer 00967,Dehradun,Delhi/NCR & North,North,Retail
+CUST00968,Customer 00968,Surat,Western States,West,Small Business
+CUST00969,Customer 00969,Dehradun,Delhi/NCR & North,North,Retail
+CUST00970,Customer 00970,Surat,Western States,West,Retail
+CUST00971,Customer 00971,Jaipur,Delhi/NCR & North,North,Retail
+CUST00972,Customer 00972,Pune,Western States,West,Corporate
+CUST00973,Customer 00973,Kochi,Southern States,South,Small Business
+CUST00974,Customer 00974,Ahmedabad,Western States,West,Small Business
+CUST00975,Customer 00975,Nagpur,Western States,West,Corporate
+CUST00976,Customer 00976,Surat,Western States,West,Retail
+CUST00977,Customer 00977,Delhi,Delhi/NCR & North,North,Retail
+CUST00978,Customer 00978,Nagpur,Western States,West,Retail
+CUST00979,Customer 00979,Lucknow,Delhi/NCR & North,North,Small Business
+CUST00980,Customer 00980,Pune,Western States,West,Retail
+CUST00981,Customer 00981,Chennai,Southern States,South,Corporate
+CUST00982,Customer 00982,Kochi,Southern States,South,Corporate
+CUST00983,Customer 00983,Nagpur,Western States,West,Small Business
+CUST00984,Customer 00984,Coimbatore,Southern States,South,Retail
+CUST00985,Customer 00985,Guwahati,Eastern States,East,Small Business
+CUST00986,Customer 00986,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00987,Customer 00987,Pune,Western States,West,Retail
+CUST00988,Customer 00988,Hyderabad,Southern States,South,Retail
+CUST00989,Customer 00989,Patna,Eastern States,East,Small Business
+CUST00990,Customer 00990,Ahmedabad,Western States,West,small business 
+CUST00991,Customer 00991,Mumbai,Western States,West,Small Business
+CUST00992,Customer 00992,Mumbai,Western States,West,Corporate
+CUST00993,Customer 00993,Kochi,Southern States,South,Retail
+CUST00994,Customer 00994,Chandigarh,Delhi/NCR & North,North,Retail
+CUST00995,Customer 00995,Ranchi,Eastern States,East,Retail
+CUST00996,Customer 00996,Delhi,Delhi/NCR & North,North,Retail
+CUST00997,Customer 00997,Jaipur,Delhi/NCR & North,North,Corporate
+CUST00998,Customer 00998,Kolkata,Eastern States,East,Corporate
+CUST00999,Customer 00999,Delhi,Delhi/NCR & North,North,Small Business
+CUST01000,Customer 01000,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01001,Customer 01001,Pune,Western States,West,Retail
+CUST01002,Customer 01002,Jaipur,Delhi/NCR & North,North,Retail
+CUST01003,Customer 01003,Ranchi,Eastern States,East,Retail
+CUST01004,Customer 01004,Kochi,Southern States,South,Small Business
+CUST01005,Customer 01005,Kochi,Southern States,South,Corporate
+CUST01006,Customer 01006,Jaipur,Delhi/NCR & North,North,Retail
+CUST01007,Customer 01007,Surat,Western States,West,Retail
+CUST01008,Customer 01008,Kochi,Southern States,South,Retail
+CUST01009,Customer 01009,Pune,Western States,West,Small Business
+CUST01010,Customer 01010,Kochi,Southern States,South,Small Business
+CUST01011,Customer 01011,Nagpur,Western States,West,Corporate
+CUST01012,Customer 01012,Chennai,Southern States,South,Retail
+CUST01013,Customer 01013,Dehradun,Delhi/NCR & North,North,Small Business
+CUST01014,Customer 01014,Nagpur,Western States,West,Corporate
+CUST01015,Customer 01015,Bengaluru,Southern States,South,Small Business
+CUST01016,Customer 01016,Surat,Western States,West,Retail
+CUST01017,Customer 01017,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01018,Customer 01018,,Eastern States,East,Retail
+CUST01019,Customer 01019,Chennai,Southern States,South,Retail
+CUST01020,Customer 01020,Kolkata,Eastern States,East,Retail
+CUST01021,Customer 01021,Guwahati,Eastern States,East,Retail
+CUST01022,Customer 01022,Ranchi,Eastern States,East,Corporate
+CUST01023,Customer 01023,Bengaluru,Southern States,South,Corporate
+CUST01024,Customer 01024,Patna,Eastern States,East,Retail
+CUST01025,Customer 01025,Nagpur,Western States,West,Corporate
+CUST01026,Customer 01026,Ahmedabad,Western States,West,Small Business
+CUST01027,Customer 01027,Nagpur,Western States,West,Retail
+CUST01028,Customer 01028,Chennai,Southern States,South,Retail
+CUST01029,Customer 01029,Pune,Western States,West,Corporate
+CUST01030,Customer 01030,Kochi,Southern States,South,Small Business
+CUST01031,Customer 01031,Kolkata,Eastern States,East,Retail
+CUST01032,Customer 01032,Chennai,Southern States,South,Retail
+CUST01033,Customer 01033,Pune,Western States,West,Retail
+CUST01034,Customer 01034,Surat,Western States,West,Retail
+CUST01035,Customer 01035,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01036,Customer 01036,Delhi,Delhi/NCR & North,North,Small Business
+CUST01037,Customer 01037,Nagpur,Western States,West,Corporate
+CUST01038,Customer 01038,Guwahati,Eastern States,East,Retail
+CUST01039,Customer 01039,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01040,Customer 01040,Bhubaneswar,Eastern States,East,Retail
+CUST01041,Customer 01041,Kolkata,Eastern States,East,Retail
+CUST01042,Customer 01042,Nagpur,Western States,West,Small Business
+CUST01043,Customer 01043,Mumbai,Western States,West,Retail
+CUST01044,Customer 01044,Delhi,Delhi/NCR & North,North,Corporate
+CUST01045,Customer 01045,Dehradun,Delhi/NCR & North,North,Retail
+CUST01046,Customer 01046,Nagpur,Western States,West,Retail
+CUST01047,Customer 01047,Jaipur,Delhi/NCR & North,North,Retail
+CUST01048,Customer 01048,Dehradun,Delhi/NCR & North,North,Retail
+CUST01049,Customer 01049,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01050,Customer 01050,Patna,Eastern States,East,Corporate
+CUST01051,Customer 01051,Ranchi,Eastern States,East,Retail
+CUST01052,Customer 01052,Jaipur,Delhi/NCR & North,North,Retail
+CUST01053,Customer 01053,Ahmedabad,Western States,West,small business 
+CUST01054,Customer 01054,Jaipur,Delhi/NCR & North,North,Retail
+CUST01055,Customer 01055,Ahmedabad,Western States,West,Corporate
+CUST01056,Customer 01056,Mumbai,Western States,West,Corporate
+CUST01057,Customer 01057,Pune,Western States,West,Corporate
+CUST01058,Customer 01058,Mumbai,Western States,West,Retail
+CUST01059,Customer 01059,Delhi,Delhi/NCR & North,North,Small Business
+CUST01060,Customer 01060,Mumbai,Western States,West,Retail
+CUST01061,Customer 01061,Mumbai,Western States,West,Corporate
+CUST01062,Customer 01062,Chennai,Southern States,South,Retail
+CUST01063,Customer 01063,Mumbai,Western States,West,Small Business
+CUST01064,Customer 01064,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01065,Customer 01065,Guwahati,Eastern States,East,Corporate
+CUST01066,Customer 01066,Jaipur,Delhi/NCR & North,North,Retail
+CUST01067,Customer 01067,Patna,Eastern States,East,Small Business
+CUST01068,Customer 01068,Dehradun,Delhi/NCR & North,North,retail 
+CUST01069,Customer 01069,Surat,Western States,West,Small Business
+CUST01070,Customer 01070,Mumbai,Western States,West,Small Business
+CUST01071,Customer 01071,Pune,Western States,West,Retail
+CUST01072,Customer 01072,Guwahati,Eastern States,East,Retail
+CUST01073,Customer 01073,Hyderabad,Southern States,South,Retail
+CUST01074,Customer 01074,Mumbai,Western States,West,Retail
+CUST01075,Customer 01075,Jaipur,Delhi/NCR & North,North,Retail
+CUST01076,Customer 01076,Patna,Eastern States,East,Retail
+CUST01077,Customer 01077,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01078,Customer 01078,Ranchi,Eastern States,East,Small Business
+CUST01079,Customer 01079,Pune,Western States,West,Retail
+CUST01080,Customer 01080,Dehradun,Delhi/NCR & North,North,Retail
+CUST01081,Customer 01081,Ahmedabad,Western States,West,Corporate
+CUST01082,Customer 01082,Coimbatore,Southern States,South,Retail
+CUST01083,Customer 01083,Nagpur,Western States,West,Small Business
+CUST01084,Customer 01084,Mumbai,Western States,West,Retail
+CUST01085,Customer 01085,Bhubaneswar,Eastern States,East,Small Business
+CUST01086,Customer 01086,Jaipur,Delhi/NCR & North,North,Small Business
+CUST01087,Customer 01087,Ranchi,Eastern States,East,Small Business
+CUST01088,Customer 01088,Guwahati,Eastern States,East,Retail
+CUST01089,Customer 01089,Delhi,Delhi/NCR & North,North,Small Business
+CUST01090,Customer 01090,Hyderabad,Southern States,South,Retail
+CUST01091,Customer 01091,Dehradun,Delhi/NCR & North,North,Retail
+CUST01092,Customer 01092,Jaipur,Delhi/NCR & North,North,Small Business
+CUST01093,Customer 01093,Jaipur,Delhi/NCR & North,North,Retail
+CUST01094,Customer 01094,Ahmedabad,Western States,West,Retail
+CUST01095,Customer 01095,Ranchi,Eastern States,East,Retail
+CUST01096,Customer 01096,Surat,Western States,West,Retail
+CUST01097,Customer 01097,Surat,Western States,West,Small Business
+CUST01098,Customer 01098,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01099,Customer 01099,Surat,Western States,West,Retail
+CUST01100,Customer 01100,Dehradun,Delhi/NCR & North,North,Retail
+CUST01101,Customer 01101,Coimbatore,Southern States,South,Retail
+CUST01102,Customer 01102,Hyderabad,Southern States,South,Small Business
+CUST01103,Customer 01103,Coimbatore,Southern States,South,Small Business
+CUST01104,Customer 01104,Ranchi,Eastern States,East,Retail
+CUST01105,Customer 01105,Ahmedabad,Western States,West,Retail
+CUST01106,Customer 01106,Kolkata,Eastern States,East,Retail
+CUST01107,Customer 01107,Kochi,Southern States,South,Corporate
+CUST01108,Customer 01108,Dehradun,Delhi/NCR & North,North,Retail
+CUST01109,Customer 01109,Coimbatore,Southern States,South,Retail
+CUST01110,Customer 01110,Mumbai,Western States,West,Retail
+CUST01111,Customer 01111,Patna,Eastern States,East,Retail
+CUST01112,Customer 01112,Mumbai,Western States,West,Retail
+CUST01113,Customer 01113,Kochi,Southern States,South,Retail
+CUST01114,Customer 01114,Delhi,Delhi/NCR & North,North,Retail
+CUST01115,Customer 01115,Chennai,Southern States,South,Corporate
+CUST01116,Customer 01116,Jaipur,Delhi/NCR & North,North,Retail
+CUST01117,Customer 01117,Patna,Eastern States,East,Retail
+CUST01118,Customer 01118,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01119,Customer 01119,Patna,Eastern States,East,Small Business
+CUST01120,Customer 01120,Lucknow,Delhi/NCR & North,North,Retail
+CUST01121,Customer 01121,Bengaluru,Southern States,South,Small Business
+CUST01122,Customer 01122,Mumbai,Western States,West,Retail
+CUST01123,Customer 01123,Pune,Western States,West,Small Business
+CUST01124,Customer 01124,Bhubaneswar,Eastern States,East,Retail
+CUST01125,Customer 01125,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01126,Customer 01126,Hyderabad,Southern States,South,Corporate
+CUST01127,Customer 01127,Jaipur,Delhi/NCR & North,North,Retail
+CUST01128,Customer 01128,Delhi,Delhi/NCR & North,North,Retail
+CUST01129,Customer 01129,Ranchi,Eastern States,East,Retail
+CUST01130,Customer 01130,Ranchi,Eastern States,East,Retail
+CUST01131,Customer 01131,Bengaluru,Southern States,South,Retail
+CUST01132,Customer 01132,Bhubaneswar,Eastern States,East,Retail
+CUST01133,Customer 01133,Hyderabad,Southern States,South,Corporate
+CUST01134,Customer 01134,Coimbatore,Southern States,South,Corporate
+CUST01135,Customer 01135,Kochi,Southern States,South,Retail
+CUST01136,Customer 01136,Kolkata,Eastern States,East,Corporate
+CUST01137,Customer 01137,Pune,Western States,West,Small Business
+CUST01138,Customer 01138,Chennai,Southern States,South,Small Business
+CUST01139,Customer 01139,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01140,Customer 01140,Bhubaneswar,Eastern States,East,Retail
+CUST01141,Customer 01141,Ranchi,Eastern States,East,Small Business
+CUST01142,Customer 01142,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01143,Customer 01143,Mumbai,Western States,West,Retail
+CUST01144,Customer 01144,Surat,Western States,West,Retail
+CUST01145,Customer 01145,Guwahati,Eastern States,East,Retail
+CUST01146,Customer 01146,Lucknow,Delhi/NCR & North,North,Retail
+CUST01147,Customer 01147,Dehradun,Delhi/NCR & North,North,Corporate
+CUST01148,Customer 01148,Pune,Western States,West,Retail
+CUST01149,Customer 01149,Nagpur,Western States,West,Retail
+CUST01150,Customer 01150,Pune,Western States,West,Retail
+CUST01151,Customer 01151,Nagpur,Western States,West,Corporate
+CUST01152,Customer 01152,Ranchi,Eastern States,East,Retail
+CUST01153,Customer 01153,Bhubaneswar,Eastern States,East,Corporate
+CUST01154,Customer 01154,Kochi,Southern States,South,Corporate
+CUST01155,Customer 01155,Bhubaneswar,Eastern States,East,Corporate
+CUST01156,Customer 01156,Dehradun,Delhi/NCR & North,North,Retail
+CUST01157,Customer 01157,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01158,Customer 01158,Mumbai,Western States,West,Retail
+CUST01159,Customer 01159,Ahmedabad,Western States,West,Retail
+CUST01160,Customer 01160,Kolkata,Eastern States,East,Retail
+CUST01161,Customer 01161,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01162,Customer 01162,Kochi,Southern States,South,Corporate
+CUST01163,Customer 01163,Patna,Eastern States,East,Retail
+CUST01164,Customer 01164,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01165,Customer 01165,Surat,Western States,West,Retail
+CUST01166,Customer 01166,Bengaluru,Southern States,South,Retail
+CUST01167,Customer 01167,Surat,Western States,West,Retail
+CUST01168,Customer 01168,Kolkata,Eastern States,East,Corporate
+CUST01169,Customer 01169,Bhubaneswar,Eastern States,East,Corporate
+CUST01170,Customer 01170,Kolkata,Eastern States,East,Corporate
+CUST01171,Customer 01171,Nagpur,Western States,West,Retail
+CUST01172,Customer 01172,Pune,Western States,West,Small Business
+CUST01173,Customer 01173,Lucknow,Delhi/NCR & North,North,Retail
+CUST01174,Customer 01174,Delhi,Delhi/NCR & North,North,Corporate
+CUST01175,Customer 01175,Jaipur,Delhi/NCR & North,North,Small Business
+CUST01176,Customer 01176,Patna,Eastern States,East,Retail
+CUST01177,Customer 01177,Hyderabad,Southern States,South,Retail
+CUST01178,Customer 01178,Patna,Eastern States,East,Small Business
+CUST01179,Customer 01179,Chennai,Southern States,South,Retail
+CUST01180,Customer 01180,Bengaluru,Southern States,South,Retail
+CUST01181,Customer 01181,Surat,Western States,West,Retail
+CUST01182,Customer 01182,Kolkata,Eastern States,East,Retail
+CUST01183,Customer 01183,Bengaluru,Southern States,South,Corporate
+CUST01184,Customer 01184,Surat,Western States,West,Retail
+CUST01185,Customer 01185,Surat,Western States,West,Corporate
+CUST01186,Customer 01186,Hyderabad,Southern States,South,Retail
+CUST01187,Customer 01187,Bengaluru,Southern States,South,Retail
+CUST01188,Customer 01188,Kochi,Southern States,South,Small Business
+CUST01189,Customer 01189,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01190,Customer 01190,Ranchi,Eastern States,East,Small Business
+CUST01191,Customer 01191,Dehradun,Delhi/NCR & North,North,Retail
+CUST01192,Customer 01192,Hyderabad,Southern States,South,Retail
+CUST01193,Customer 01193,Chennai,Southern States,South,Retail
+CUST01194,Customer 01194,Guwahati,Eastern States,East,Retail
+CUST01195,Customer 01195,Pune,Western States,West,Corporate
+CUST01196,Customer 01196,Hyderabad,Southern States,South,Retail
+CUST01197,Customer 01197,Jaipur,Delhi/NCR & North,North,Small Business
+CUST01198,Customer 01198,Chennai,Southern States,South,Retail
+CUST01199,Customer 01199,Kolkata,Eastern States,East,Retail
+CUST01200,Customer 01200,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01201,Customer 01201,Kolkata,Eastern States,East,Corporate
+CUST01202,Customer 01202,Kolkata,Eastern States,East,Corporate
+CUST01203,Customer 01203,Ahmedabad,Western States,West,Retail
+CUST01204,Customer 01204,Hyderabad,Southern States,South,Retail
+CUST01205,Customer 01205,Pune,Western States,West,Corporate
+CUST01206,Customer 01206,Mumbai,Western States,West,Retail
+CUST01207,Customer 01207,Bhubaneswar,Eastern States,East,Corporate
+CUST01208,Customer 01208,Nagpur,Western States,West,Retail
+CUST01209,Customer 01209,Delhi,Delhi/NCR & North,North,Retail
+CUST01210,Customer 01210,Mumbai,Western States,West,Retail
+CUST01211,Customer 01211,Guwahati,Eastern States,East,Corporate
+CUST01212,Customer 01212,Coimbatore,Southern States,South,Retail
+CUST01213,Customer 01213,Coimbatore,Southern States,South,Retail
+CUST01214,Customer 01214,Kochi,Southern States,South,Retail
+CUST01215,Customer 01215,Ahmedabad,Western States,West,Retail
+CUST01216,Customer 01216,Delhi,Delhi/NCR & North,North,Small Business
+CUST01217,Customer 01217,Kolkata,Eastern States,East,Corporate
+CUST01218,Customer 01218,Bhubaneswar,Eastern States,East,Corporate
+CUST01219,Customer 01219,Lucknow,Delhi/NCR & North,North,Retail
+CUST01220,Customer 01220,Pune,Western States,West,Retail
+CUST01221,Customer 01221,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01222,Customer 01222,Guwahati,Eastern States,East,Retail
+CUST01223,Customer 01223,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01224,Customer 01224,Dehradun,Delhi/NCR & North,North,retail 
+CUST01225,Customer 01225,Chennai,Southern States,South,Small Business
+CUST01226,Customer 01226,Lucknow,Delhi/NCR & North,North,Retail
+CUST01227,Customer 01227,Bengaluru,Southern States,South,Retail
+CUST01228,Customer 01228,Patna,Eastern States,East,Retail
+CUST01229,Customer 01229,Surat,Western States,West,Corporate
+CUST01230,Customer 01230,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01231,Customer 01231,Surat,Western States,West,Corporate
+CUST01232,Customer 01232,Kolkata,Eastern States,East,Retail
+CUST01233,Customer 01233,Ranchi,Eastern States,East,Retail
+CUST01234,Customer 01234,Ahmedabad,Western States,West,Retail
+CUST01235,Customer 01235,Pune,Western States,West,Small Business
+CUST01236,Customer 01236,Patna,Eastern States,East,Retail
+CUST01237,Customer 01237,Hyderabad,Southern States,South,Corporate
+CUST01238,Customer 01238,Nagpur,Western States,West,Retail
+CUST01239,Customer 01239,Kochi,Southern States,South,Corporate
+CUST01240,Customer 01240,Bhubaneswar,Eastern States,East,Small Business
+CUST01241,Customer 01241,Chennai,Southern States,South,Retail
+CUST01242,Customer 01242,Bengaluru,Southern States,South,Retail
+CUST01243,Customer 01243,Delhi,Delhi/NCR & North,North,Retail
+CUST01244,Customer 01244,Dehradun,Delhi/NCR & North,North,Retail
+CUST01245,Customer 01245,Bengaluru,Southern States,South,Corporate
+CUST01246,Customer 01246,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01247,Customer 01247,Pune,Western States,West,Retail
+CUST01248,Customer 01248,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01249,Customer 01249,Dehradun,Delhi/NCR & North,North,Retail
+CUST01250,Customer 01250,Kochi,Southern States,South,Small Business
+CUST01251,Customer 01251,Pune,Western States,West,Retail
+CUST01252,Customer 01252,Coimbatore,Southern States,South,Corporate
+CUST01253,Customer 01253,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01254,Customer 01254,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01255,Customer 01255,Pune,Western States,West,Corporate
+CUST01256,Customer 01256,Bengaluru,Southern States,South,Retail
+CUST01257,Customer 01257,Kolkata,Eastern States,East,Retail
+CUST01258,Customer 01258,Kochi,Southern States,South,Retail
+CUST01259,Customer 01259,Ranchi,Eastern States,East,Corporate
+CUST01260,Customer 01260,Jaipur,Delhi/NCR & North,North,Small Business
+CUST01261,Customer 01261,Kolkata,Eastern States,East,Retail
+CUST01262,Customer 01262,Mumbai,Western States,West,Corporate
+CUST01263,Customer 01263,Patna,Eastern States,East,Corporate
+CUST01264,Customer 01264,Surat,Western States,West,Retail
+CUST01265,Customer 01265,Mumbai,Western States,West,Retail
+CUST01266,Customer 01266,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01267,Customer 01267,Nagpur,Western States,West,Corporate
+CUST01268,Customer 01268,Mumbai,Western States,West,Retail
+CUST01269,Customer 01269,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01270,Customer 01270,Bengaluru,Southern States,South,Corporate
+CUST01271,Customer 01271,Bengaluru,Southern States,South,Retail
+CUST01272,Customer 01272,Ranchi,Eastern States,East,Corporate
+CUST01273,Customer 01273,Coimbatore,Southern States,South,Retail
+CUST01274,Customer 01274,Patna,Eastern States,East,Retail
+CUST01275,Customer 01275,Hyderabad,Southern States,South,Corporate
+CUST01276,Customer 01276,Guwahati,Eastern States,East,Small Business
+CUST01277,Customer 01277,Bengaluru,Southern States,South,Retail
+CUST01278,Customer 01278,Bengaluru,Southern States,South,Small Business
+CUST01279,Customer 01279,Mumbai,Western States,West,Corporate
+CUST01280,Customer 01280,Bhubaneswar,Eastern States,East,Small Business
+CUST01281,Customer 01281,Kolkata,Eastern States,East,Small Business
+CUST01282,Customer 01282,Patna,Eastern States,East,Retail
+CUST01283,Customer 01283,Surat,Western States,West,Retail
+CUST01284,Customer 01284,Ranchi,Eastern States,East,Retail
+CUST01285,Customer 01285,Ranchi,Eastern States,East,Small Business
+CUST01286,Customer 01286,Bengaluru,Southern States,South,Retail
+CUST01287,Customer 01287,Delhi,Delhi/NCR & North,North,Retail
+CUST01288,Customer 01288,Mumbai,Western States,West,Retail
+CUST01289,Customer 01289,,Delhi/NCR & North,North,Small Business
+CUST01290,Customer 01290,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01291,Customer 01291,Ranchi,Eastern States,East,Retail
+CUST01292,Customer 01292,Coimbatore,Southern States,South,Retail
+CUST01293,Customer 01293,Dehradun,Delhi/NCR & North,North,Corporate
+CUST01294,Customer 01294,Coimbatore,Southern States,South,Small Business
+CUST01295,Customer 01295,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01296,Customer 01296,Kochi,Southern States,South,Retail
+CUST01297,Customer 01297,Kolkata,Eastern States,East,Small Business
+CUST01298,Customer 01298,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01299,Customer 01299,Kochi,Southern States,South,Corporate
+CUST01300,Customer 01300,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01301,Customer 01301,Pune,Western States,West,Retail
+CUST01302,Customer 01302,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01303,Customer 01303,Nagpur,Western States,West,Retail
+CUST01304,Customer 01304,Bengaluru,Southern States,South,Retail
+CUST01305,Customer 01305,Bhubaneswar,Eastern States,East,Retail
+CUST01306,Customer 01306,Pune,Western States,West,Retail
+CUST01307,Customer 01307,Jaipur,Delhi/NCR & North,North,Small Business
+CUST01308,Customer 01308,Bengaluru,Southern States,South,Corporate
+CUST01309,Customer 01309,Guwahati,Eastern States,East,Corporate
+CUST01310,Customer 01310,Lucknow,Delhi/NCR & North,North,Retail
+CUST01311,Customer 01311,Coimbatore,Southern States,South,Corporate
+CUST01312,Customer 01312,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01313,Customer 01313,Ranchi,Eastern States,East,Corporate
+CUST01314,Customer 01314,Mumbai,Western States,West,Retail
+CUST01315,Customer 01315,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01316,Customer 01316,Ahmedabad,Western States,West,Corporate
+CUST01317,Customer 01317,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01318,Customer 01318,Bhubaneswar,Eastern States,East,Retail
+CUST01319,Customer 01319,Dehradun,Delhi/NCR & North,North,Retail
+CUST01320,Customer 01320,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01321,Customer 01321,,Eastern States,East,Retail
+CUST01322,Customer 01322,Kochi,Southern States,South,Retail
+CUST01323,Customer 01323,Surat,Western States,West,Retail
+CUST01324,Customer 01324,Coimbatore,Southern States,South,Corporate
+CUST01325,Customer 01325,Chennai,Southern States,South,Small Business
+CUST01326,Customer 01326,Dehradun,Delhi/NCR & North,North,Retail
+CUST01327,Customer 01327,Dehradun,Delhi/NCR & North,North,Corporate
+CUST01328,Customer 01328,Kochi,Southern States,South,Corporate
+CUST01329,Customer 01329,Surat,Western States,West,Retail
+CUST01330,Customer 01330,Bengaluru,Southern States,South,retail 
+CUST01331,Customer 01331,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01332,Customer 01332,Kochi,Southern States,South,Small Business
+CUST01333,Customer 01333,Bhubaneswar,Eastern States,East,Retail
+CUST01334,Customer 01334,Nagpur,Western States,West,Small Business
+CUST01335,Customer 01335,,Southern States,South,Corporate
+CUST01336,Customer 01336,Surat,Western States,West,Corporate
+CUST01337,Customer 01337,Jaipur,Delhi/NCR & North,North,Retail
+CUST01338,Customer 01338,Bhubaneswar,Eastern States,East,Retail
+CUST01339,Customer 01339,Surat,Western States,West,corporate 
+CUST01340,Customer 01340,Surat,Western States,West,Retail
+CUST01341,Customer 01341,Chennai,Southern States,South,Retail
+CUST01342,Customer 01342,Kochi,Southern States,South,Small Business
+CUST01343,Customer 01343,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01344,Customer 01344,Nagpur,Western States,West,Corporate
+CUST01345,Customer 01345,Jaipur,Delhi/NCR & North,North,Retail
+CUST01346,Customer 01346,Dehradun,Delhi/NCR & North,North,Retail
+CUST01347,Customer 01347,Coimbatore,Southern States,South,Small Business
+CUST01348,Customer 01348,Pune,Western States,West,Retail
+CUST01349,Customer 01349,Kolkata,Eastern States,East,Retail
+CUST01350,Customer 01350,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01351,Customer 01351,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01352,Customer 01352,Guwahati,Eastern States,East,Retail
+CUST01353,Customer 01353,Ahmedabad,Western States,West,Small Business
+CUST01354,Customer 01354,Lucknow,Delhi/NCR & North,North,Retail
+CUST01355,Customer 01355,Jaipur,Delhi/NCR & North,North,Retail
+CUST01356,Customer 01356,Patna,Eastern States,East,Corporate
+CUST01357,Customer 01357,Kolkata,Eastern States,East,Retail
+CUST01358,Customer 01358,Kolkata,Eastern States,East,Retail
+CUST01359,Customer 01359,Coimbatore,Southern States,South,Retail
+CUST01360,Customer 01360,Ranchi,Eastern States,East,Small Business
+CUST01361,Customer 01361,Dehradun,Delhi/NCR & North,North,Retail
+CUST01362,Customer 01362,Kolkata,Eastern States,East,Retail
+CUST01363,Customer 01363,Chennai,Southern States,South,Retail
+CUST01364,Customer 01364,Lucknow,Delhi/NCR & North,North,Retail
+CUST01365,Customer 01365,Kolkata,Eastern States,East,Retail
+CUST01366,Customer 01366,Chennai,Southern States,South,Retail
+CUST01367,Customer 01367,Hyderabad,Southern States,South,Small Business
+CUST01368,Customer 01368,Jaipur,Delhi/NCR & North,North,Retail
+CUST01369,Customer 01369,Bengaluru,Southern States,South,Corporate
+CUST01370,Customer 01370,Guwahati,Eastern States,East,Corporate
+CUST01371,Customer 01371,Guwahati,Eastern States,East,Corporate
+CUST01372,Customer 01372,Dehradun,Delhi/NCR & North,North,Small Business
+CUST01373,Customer 01373,Surat,Western States,West,Corporate
+CUST01374,Customer 01374,Kolkata,Eastern States,East,Retail
+CUST01375,Customer 01375,Bengaluru,Southern States,South,Small Business
+CUST01376,Customer 01376,Coimbatore,Southern States,South,Retail
+CUST01377,Customer 01377,Ranchi,Eastern States,East,Retail
+CUST01378,Customer 01378,Hyderabad,Southern States,South,Corporate
+CUST01379,Customer 01379,Bengaluru,Southern States,South,Small Business
+CUST01380,Customer 01380,Surat,Western States,West,Corporate
+CUST01381,Customer 01381,Kochi,Southern States,South,Retail
+CUST01382,Customer 01382,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01383,Customer 01383,Kolkata,Eastern States,East,Corporate
+CUST01384,Customer 01384,Ahmedabad,Western States,West,Retail
+CUST01385,Customer 01385,Delhi,Delhi/NCR & North,North,Corporate
+CUST01386,Customer 01386,Mumbai,Western States,West,Retail
+CUST01387,Customer 01387,Mumbai,Western States,West,Small Business
+CUST01388,Customer 01388,Mumbai,Western States,West,Retail
+CUST01389,Customer 01389,Kochi,Southern States,South,Retail
+CUST01390,Customer 01390,Lucknow,Delhi/NCR & North,North,Retail
+CUST01391,Customer 01391,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01392,Customer 01392,Delhi,Delhi/NCR & North,North,Small Business
+CUST01393,Customer 01393,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01394,Customer 01394,Hyderabad,Southern States,South,Retail
+CUST01395,Customer 01395,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01396,Customer 01396,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01397,Customer 01397,Nagpur,Western States,West,Corporate
+CUST01398,Customer 01398,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01399,Customer 01399,Lucknow,Delhi/NCR & North,North,Retail
+CUST01400,Customer 01400,Pune,Western States,West,Retail
+CUST01401,Customer 01401,Pune,Western States,West,Small Business
+CUST01402,Customer 01402,Coimbatore,Southern States,South,Small Business
+CUST01403,Customer 01403,Kochi,Southern States,South,Retail
+CUST01404,Customer 01404,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01405,Customer 01405,,Southern States,South,Retail
+CUST01406,Customer 01406,Delhi,Delhi/NCR & North,North,Corporate
+CUST01407,Customer 01407,Bhubaneswar,Eastern States,East,Retail
+CUST01408,Customer 01408,Lucknow,Delhi/NCR & North,North,Retail
+CUST01409,Customer 01409,Guwahati,Eastern States,East,Retail
+CUST01410,Customer 01410,Lucknow,Delhi/NCR & North,North,Retail
+CUST01411,Customer 01411,Kolkata,Eastern States,East,Small Business
+CUST01412,Customer 01412,Chennai,Southern States,South,Retail
+CUST01413,Customer 01413,Pune,Western States,West,Retail
+CUST01414,Customer 01414,Jaipur,Delhi/NCR & North,North,Retail
+CUST01415,Customer 01415,Lucknow,Delhi/NCR & North,North,Retail
+CUST01416,Customer 01416,Mumbai,Western States,West,Small Business
+CUST01417,Customer 01417,Surat,Western States,West,Retail
+CUST01418,Customer 01418,Ahmedabad,Western States,West,Retail
+CUST01419,Customer 01419,Bengaluru,Southern States,South,Retail
+CUST01420,Customer 01420,Delhi,Delhi/NCR & North,North,Retail
+CUST01421,Customer 01421,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01422,Customer 01422,Lucknow,Delhi/NCR & North,North,Retail
+CUST01423,Customer 01423,Pune,Western States,West,Retail
+CUST01424,Customer 01424,Coimbatore,Southern States,South,Corporate
+CUST01425,Customer 01425,Guwahati,Eastern States,East,Retail
+CUST01426,Customer 01426,Pune,Western States,West,Corporate
+CUST01427,Customer 01427,Guwahati,Eastern States,East,Corporate
+CUST01428,Customer 01428,Patna,Eastern States,East,Retail
+CUST01429,Customer 01429,Delhi,Delhi/NCR & North,North,Retail
+CUST01430,Customer 01430,Mumbai,Western States,West,Retail
+CUST01431,Customer 01431,Lucknow,Delhi/NCR & North,North,Retail
+CUST01432,Customer 01432,Kochi,Southern States,South,Retail
+CUST01433,Customer 01433,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01434,Customer 01434,,Western States,West,Small Business
+CUST01435,Customer 01435,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01436,Customer 01436,Nagpur,Western States,West,Small Business
+CUST01437,Customer 01437,Kochi,Southern States,South,Retail
+CUST01438,Customer 01438,Chennai,Southern States,South,Corporate
+CUST01439,Customer 01439,,Delhi/NCR & North,North,Retail
+CUST01440,Customer 01440,Ahmedabad,Western States,West,Corporate
+CUST01441,Customer 01441,Guwahati,Eastern States,East,Small Business
+CUST01442,Customer 01442,Kochi,Southern States,South,Retail
+CUST01443,Customer 01443,Ahmedabad,Western States,West,Retail
+CUST01444,Customer 01444,Guwahati,Eastern States,East,Retail
+CUST01445,Customer 01445,Surat,Western States,West,Corporate
+CUST01446,Customer 01446,Nagpur,Western States,West,Retail
+CUST01447,Customer 01447,Bhubaneswar,Eastern States,East,Retail
+CUST01448,Customer 01448,Bhubaneswar,Eastern States,East,Corporate
+CUST01449,Customer 01449,Hyderabad,Southern States,South,Retail
+CUST01450,Customer 01450,Chennai,Southern States,South,Retail
+CUST01451,Customer 01451,Nagpur,Western States,West,Retail
+CUST01452,Customer 01452,Surat,Western States,West,Retail
+CUST01453,Customer 01453,Dehradun,Delhi/NCR & North,North,Retail
+CUST01454,Customer 01454,Hyderabad,Southern States,South,Corporate
+CUST01455,Customer 01455,Bhubaneswar,Eastern States,East,Retail
+CUST01456,Customer 01456,Patna,Eastern States,East,Retail
+CUST01457,Customer 01457,Delhi,Delhi/NCR & North,North,Retail
+CUST01458,Customer 01458,Pune,Western States,West,Retail
+CUST01459,Customer 01459,Lucknow,Delhi/NCR & North,North,Retail
+CUST01460,Customer 01460,Patna,Eastern States,East,Retail
+CUST01461,Customer 01461,Dehradun,Delhi/NCR & North,North,Retail
+CUST01462,Customer 01462,Lucknow,Delhi/NCR & North,North,Retail
+CUST01463,Customer 01463,Ranchi,Eastern States,East,Small Business
+CUST01464,Customer 01464,Bhubaneswar,Eastern States,East,Small Business
+CUST01465,Customer 01465,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01466,Customer 01466,Dehradun,Delhi/NCR & North,North,Retail
+CUST01467,Customer 01467,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01468,Customer 01468,Dehradun,Delhi/NCR & North,North,Corporate
+CUST01469,Customer 01469,Jaipur,Delhi/NCR & North,North,Retail
+CUST01470,Customer 01470,Kochi,Southern States,South,Small Business
+CUST01471,Customer 01471,Nagpur,Western States,West,Retail
+CUST01472,Customer 01472,Lucknow,Delhi/NCR & North,North,Retail
+CUST01473,Customer 01473,Bengaluru,Southern States,South,Retail
+CUST01474,Customer 01474,Surat,Western States,West,Small Business
+CUST01475,Customer 01475,Bhubaneswar,Eastern States,East,Retail
+CUST01476,Customer 01476,Patna,Eastern States,East,Small Business
+CUST01477,Customer 01477,Nagpur,Western States,West,Corporate
+CUST01478,Customer 01478,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01479,Customer 01479,Guwahati,Eastern States,East,Corporate
+CUST01480,Customer 01480,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01481,Customer 01481,Bengaluru,Southern States,South,Retail
+CUST01482,Customer 01482,Hyderabad,Southern States,South,Corporate
+CUST01483,Customer 01483,Guwahati,Eastern States,East,Corporate
+CUST01484,Customer 01484,Kochi,Southern States,South,Corporate
+CUST01485,Customer 01485,Coimbatore,Southern States,South,Retail
+CUST01486,Customer 01486,Nagpur,Western States,West,Retail
+CUST01487,Customer 01487,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01488,Customer 01488,Dehradun,Delhi/NCR & North,North,Retail
+CUST01489,Customer 01489,Bhubaneswar,Eastern States,East,Corporate
+CUST01490,Customer 01490,Bengaluru,Southern States,South,Retail
+CUST01491,Customer 01491,Patna,Eastern States,East,Small Business
+CUST01492,Customer 01492,Mumbai,Western States,West,Corporate
+CUST01493,Customer 01493,Dehradun,Delhi/NCR & North,North,Retail
+CUST01494,Customer 01494,Lucknow,Delhi/NCR & North,North,Retail
+CUST01495,Customer 01495,Chennai,Southern States,South,Corporate
+CUST01496,Customer 01496,Dehradun,Delhi/NCR & North,North,Retail
+CUST01497,Customer 01497,Jaipur,Delhi/NCR & North,North,Retail
+CUST01498,Customer 01498,Pune,Western States,West,Corporate
+CUST01499,Customer 01499,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01500,Customer 01500,Chennai,Southern States,South,Retail
+CUST01501,Customer 01501,Jaipur,Delhi/NCR & North,North,Retail
+CUST01502,Customer 01502,Coimbatore,Southern States,South,Retail
+CUST01503,Customer 01503,Lucknow,Delhi/NCR & North,North,Retail
+CUST01504,Customer 01504,Kolkata,Eastern States,East,Small Business
+CUST01505,Customer 01505,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01506,Customer 01506,Jaipur,Delhi/NCR & North,North,Retail
+CUST01507,Customer 01507,Mumbai,Western States,West,Corporate
+CUST01508,Customer 01508,Patna,Eastern States,East,Corporate
+CUST01509,Customer 01509,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01510,Customer 01510,Ranchi,Eastern States,East,Small Business
+CUST01511,Customer 01511,Dehradun,Delhi/NCR & North,North,Retail
+CUST01512,Customer 01512,Delhi,Delhi/NCR & North,North,Corporate
+CUST01513,Customer 01513,Ahmedabad,Western States,West,Small Business
+CUST01514,Customer 01514,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01515,Customer 01515,Jaipur,Delhi/NCR & North,North,Retail
+CUST01516,Customer 01516,Dehradun,Delhi/NCR & North,North,Retail
+CUST01517,Customer 01517,Mumbai,Western States,West,Corporate
+CUST01518,Customer 01518,Chennai,Southern States,South,Small Business
+CUST01519,Customer 01519,Guwahati,Eastern States,East,Retail
+CUST01520,Customer 01520,Chennai,Southern States,South,Retail
+CUST01521,Customer 01521,Pune,Western States,West,Retail
+CUST01522,Customer 01522,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01523,Customer 01523,Hyderabad,Southern States,South,Retail
+CUST01524,Customer 01524,Patna,Eastern States,East,Retail
+CUST01525,Customer 01525,Dehradun,Delhi/NCR & North,North,Retail
+CUST01526,Customer 01526,Jaipur,Delhi/NCR & North,North,Retail
+CUST01527,Customer 01527,Dehradun,Delhi/NCR & North,North,Small Business
+CUST01528,Customer 01528,Surat,Western States,West,Retail
+CUST01529,Customer 01529,Hyderabad,Southern States,South,Corporate
+CUST01530,Customer 01530,Surat,Western States,West,Retail
+CUST01531,Customer 01531,Surat,Western States,West,Corporate
+CUST01532,Customer 01532,Pune,Western States,West,Small Business
+CUST01533,Customer 01533,Nagpur,Western States,West,Retail
+CUST01534,Customer 01534,Nagpur,Western States,West,Corporate
+CUST01535,Customer 01535,Patna,Eastern States,East,Corporate
+CUST01536,Customer 01536,Chennai,Southern States,South,Corporate
+CUST01537,Customer 01537,Surat,Western States,West,Retail
+CUST01538,Customer 01538,Ahmedabad,Western States,West,Retail
+CUST01539,Customer 01539,Coimbatore,Southern States,South,Retail
+CUST01540,Customer 01540,Bengaluru,Southern States,South,Retail
+CUST01541,Customer 01541,Nagpur,Western States,West,Small Business
+CUST01542,Customer 01542,Hyderabad,Southern States,South,Corporate
+CUST01543,Customer 01543,Kochi,Southern States,South,Retail
+CUST01544,Customer 01544,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01545,Customer 01545,Delhi,Delhi/NCR & North,North,Small Business
+CUST01546,Customer 01546,Guwahati,Eastern States,East,Retail
+CUST01547,Customer 01547,Delhi,Delhi/NCR & North,North,Retail
+CUST01548,Customer 01548,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01549,Customer 01549,Jaipur,Delhi/NCR & North,North,Retail
+CUST01550,Customer 01550,Dehradun,Delhi/NCR & North,North,Small Business
+CUST01551,Customer 01551,Mumbai,Western States,West,Corporate
+CUST01552,Customer 01552,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01553,Customer 01553,Guwahati,Eastern States,East,Retail
+CUST01554,Customer 01554,Guwahati,Eastern States,East,Retail
+CUST01555,Customer 01555,Guwahati,Eastern States,East,Small Business
+CUST01556,Customer 01556,Hyderabad,Southern States,South,Retail
+CUST01557,Customer 01557,Ahmedabad,Western States,West,Retail
+CUST01558,Customer 01558,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01559,Customer 01559,Kochi,Southern States,South,Corporate
+CUST01560,Customer 01560,Kolkata,Eastern States,East,Retail
+CUST01561,Customer 01561,Dehradun,Delhi/NCR & North,North,Retail
+CUST01562,Customer 01562,Hyderabad,Southern States,South,Retail
+CUST01563,Customer 01563,Coimbatore,Southern States,South,Corporate
+CUST01564,Customer 01564,Kochi,Southern States,South,Retail
+CUST01565,Customer 01565,Jaipur,Delhi/NCR & North,North,Retail
+CUST01566,Customer 01566,Nagpur,Western States,West,Retail
+CUST01567,Customer 01567,Delhi,Delhi/NCR & North,North,Retail
+CUST01568,Customer 01568,Ahmedabad,Western States,West,Small Business
+CUST01569,Customer 01569,Kolkata,Eastern States,East,Retail
+CUST01570,Customer 01570,Chennai,Southern States,South,Retail
+CUST01571,Customer 01571,Surat,Western States,West,Retail
+CUST01572,Customer 01572,Jaipur,Delhi/NCR & North,North,Retail
+CUST01573,Customer 01573,Dehradun,Delhi/NCR & North,North,Retail
+CUST01574,Customer 01574,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01575,Customer 01575,Coimbatore,Southern States,South,retail 
+CUST01576,Customer 01576,Coimbatore,Southern States,South,Small Business
+CUST01577,Customer 01577,Jaipur,Delhi/NCR & North,North,Small Business
+CUST01578,Customer 01578,Hyderabad,Southern States,South,Retail
+CUST01579,Customer 01579,Lucknow,Delhi/NCR & North,North,Retail
+CUST01580,Customer 01580,Jaipur,Delhi/NCR & North,North,Retail
+CUST01581,Customer 01581,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01582,Customer 01582,Ranchi,Eastern States,East,Retail
+CUST01583,Customer 01583,Dehradun,Delhi/NCR & North,North,Retail
+CUST01584,Customer 01584,Patna,Eastern States,East,Small Business
+CUST01585,Customer 01585,Hyderabad,Southern States,South,Small Business
+CUST01586,Customer 01586,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01587,Customer 01587,Nagpur,Western States,West,Retail
+CUST01588,Customer 01588,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01589,Customer 01589,Surat,Western States,West,Small Business
+CUST01590,Customer 01590,Delhi,Delhi/NCR & North,North,Retail
+CUST01591,Customer 01591,Lucknow,Delhi/NCR & North,North,Retail
+CUST01592,Customer 01592,Hyderabad,Southern States,South,Retail
+CUST01593,Customer 01593,Patna,Eastern States,East,Retail
+CUST01594,Customer 01594,Delhi,Delhi/NCR & North,North,Retail
+CUST01595,Customer 01595,Chennai,Southern States,South,Retail
+CUST01596,Customer 01596,Kochi,Southern States,South,Retail
+CUST01597,Customer 01597,Jaipur,Delhi/NCR & North,North,Retail
+CUST01598,Customer 01598,Guwahati,Eastern States,East,Retail
+CUST01599,Customer 01599,Ranchi,Eastern States,East,Retail
+CUST01600,Customer 01600,Ranchi,Eastern States,East,Retail
+CUST01601,Customer 01601,Delhi,Delhi/NCR & North,North,Retail
+CUST01602,Customer 01602,Hyderabad,Southern States,South,Retail
+CUST01603,Customer 01603,Ahmedabad,Western States,West,Retail
+CUST01604,Customer 01604,Delhi,Delhi/NCR & North,North,Corporate
+CUST01605,Customer 01605,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01606,Customer 01606,Hyderabad,Southern States,South,Retail
+CUST01607,Customer 01607,Chennai,Southern States,South,Corporate
+CUST01608,Customer 01608,Nagpur,Western States,West,Retail
+CUST01609,Customer 01609,Jaipur,Delhi/NCR & North,North,Retail
+CUST01610,Customer 01610,Ahmedabad,Western States,West,Small Business
+CUST01611,Customer 01611,Mumbai,Western States,West,Corporate
+CUST01612,Customer 01612,Hyderabad,Southern States,South,Retail
+CUST01613,Customer 01613,Surat,Western States,West,Retail
+CUST01614,Customer 01614,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01615,Customer 01615,Patna,Eastern States,East,Retail
+CUST01616,Customer 01616,Delhi,Delhi/NCR & North,North,Small Business
+CUST01617,Customer 01617,Chennai,Southern States,South,Retail
+CUST01618,Customer 01618,Guwahati,Eastern States,East,Retail
+CUST01619,Customer 01619,Chennai,Southern States,South,Retail
+CUST01620,Customer 01620,Coimbatore,Southern States,South,Retail
+CUST01621,Customer 01621,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01622,Customer 01622,Kochi,Southern States,South,Corporate
+CUST01623,Customer 01623,Hyderabad,Southern States,South,Retail
+CUST01624,Customer 01624,Surat,Western States,West,Retail
+CUST01625,Customer 01625,Hyderabad,Southern States,South,Retail
+CUST01626,Customer 01626,Bengaluru,Southern States,South,Retail
+CUST01627,Customer 01627,Nagpur,Western States,West,Retail
+CUST01628,Customer 01628,Guwahati,Eastern States,East,Corporate
+CUST01629,Customer 01629,,Delhi/NCR & North,North,Retail
+CUST01630,Customer 01630,Chennai,Southern States,South,Small Business
+CUST01631,Customer 01631,Surat,Western States,West,Small Business
+CUST01632,Customer 01632,Nagpur,Western States,West,Small Business
+CUST01633,Customer 01633,Patna,Eastern States,East,Small Business
+CUST01634,Customer 01634,Kochi,Southern States,South,Retail
+CUST01635,Customer 01635,Ahmedabad,Western States,West,Retail
+CUST01636,Customer 01636,Surat,Western States,West,Small Business
+CUST01637,Customer 01637,Pune,Western States,West,Retail
+CUST01638,Customer 01638,Coimbatore,Southern States,South,Corporate
+CUST01639,Customer 01639,Pune,Western States,West,Corporate
+CUST01640,Customer 01640,Surat,Western States,West,Retail
+CUST01641,Customer 01641,Chennai,Southern States,South,Retail
+CUST01642,Customer 01642,Surat,Western States,West,Corporate
+CUST01643,Customer 01643,Dehradun,Delhi/NCR & North,North,Corporate
+CUST01644,Customer 01644,Ranchi,Eastern States,East,Small Business
+CUST01645,Customer 01645,Dehradun,Delhi/NCR & North,North,Retail
+CUST01646,Customer 01646,Lucknow,Delhi/NCR & North,North,Retail
+CUST01647,Customer 01647,Guwahati,Eastern States,East,Corporate
+CUST01648,Customer 01648,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01649,Customer 01649,Surat,Western States,West,Retail
+CUST01650,Customer 01650,Dehradun,Delhi/NCR & North,North,Small Business
+CUST01651,Customer 01651,Kolkata,Eastern States,East,Retail
+CUST01652,Customer 01652,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01653,Customer 01653,Patna,Eastern States,East,Retail
+CUST01654,Customer 01654,Ranchi,Eastern States,East,Corporate
+CUST01655,Customer 01655,Coimbatore,Southern States,South,Retail
+CUST01656,Customer 01656,Coimbatore,Southern States,South,Corporate
+CUST01657,Customer 01657,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01658,Customer 01658,Chennai,Southern States,South,Corporate
+CUST01659,Customer 01659,Jaipur,Delhi/NCR & North,North,Retail
+CUST01660,Customer 01660,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01661,Customer 01661,Ahmedabad,Western States,West,Retail
+CUST01662,Customer 01662,Bhubaneswar,Eastern States,East,Retail
+CUST01663,Customer 01663,Coimbatore,Southern States,South,Retail
+CUST01664,Customer 01664,Ahmedabad,Western States,West,Corporate
+CUST01665,Customer 01665,Kochi,Southern States,South,Retail
+CUST01666,Customer 01666,Dehradun,Delhi/NCR & North,North,Small Business
+CUST01667,Customer 01667,Patna,Eastern States,East,Retail
+CUST01668,Customer 01668,Chennai,Southern States,South,Retail
+CUST01669,Customer 01669,Patna,Eastern States,East,Corporate
+CUST01670,Customer 01670,Bhubaneswar,Eastern States,East,Small Business
+CUST01671,Customer 01671,Guwahati,Eastern States,East,Retail
+CUST01672,Customer 01672,Hyderabad,Southern States,South,Retail
+CUST01673,Customer 01673,Coimbatore,Southern States,South,Retail
+CUST01674,Customer 01674,Coimbatore,Southern States,South,Corporate
+CUST01675,Customer 01675,Pune,Western States,West,Corporate
+CUST01676,Customer 01676,Pune,Western States,West,Retail
+CUST01677,Customer 01677,Chennai,Southern States,South,Retail
+CUST01678,Customer 01678,Ahmedabad,Western States,West,Corporate
+CUST01679,Customer 01679,Guwahati,Eastern States,East,Retail
+CUST01680,Customer 01680,Kolkata,Eastern States,East,Corporate
+CUST01681,Customer 01681,Lucknow,Delhi/NCR & North,North,Retail
+CUST01682,Customer 01682,Dehradun,Delhi/NCR & North,North,Retail
+CUST01683,Customer 01683,Surat,Western States,West,Corporate
+CUST01684,Customer 01684,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01685,Customer 01685,Jaipur,Delhi/NCR & North,North,Retail
+CUST01686,Customer 01686,Ahmedabad,Western States,West,Corporate
+CUST01687,Customer 01687,Pune,Western States,West,Retail
+CUST01688,Customer 01688,Dehradun,Delhi/NCR & North,North,Corporate
+CUST01689,Customer 01689,Surat,Western States,West,Retail
+CUST01690,Customer 01690,Nagpur,Western States,West,Corporate
+CUST01691,Customer 01691,Dehradun,Delhi/NCR & North,North,Retail
+CUST01692,Customer 01692,Jaipur,Delhi/NCR & North,North,corporate 
+CUST01693,Customer 01693,Nagpur,Western States,West,Retail
+CUST01694,Customer 01694,Dehradun,Delhi/NCR & North,North,Retail
+CUST01695,Customer 01695,Surat,Western States,West,Retail
+CUST01696,Customer 01696,Patna,Eastern States,East,Small Business
+CUST01697,Customer 01697,Pune,Western States,West,Corporate
+CUST01698,Customer 01698,Patna,Eastern States,East,Retail
+CUST01699,Customer 01699,Ahmedabad,Western States,West,Corporate
+CUST01700,Customer 01700,Pune,Western States,West,Small Business
+CUST01701,Customer 01701,Hyderabad,Southern States,South,Small Business
+CUST01702,Customer 01702,Chennai,Southern States,South,Retail
+CUST01703,Customer 01703,Mumbai,Western States,West,Retail
+CUST01704,Customer 01704,Bengaluru,Southern States,South,Retail
+CUST01705,Customer 01705,Chennai,Southern States,South,Small Business
+CUST01706,Customer 01706,Bengaluru,Southern States,South,Retail
+CUST01707,Customer 01707,Guwahati,Eastern States,East,Small Business
+CUST01708,Customer 01708,Dehradun,Delhi/NCR & North,North,Retail
+CUST01709,Customer 01709,Pune,Western States,West,Corporate
+CUST01710,Customer 01710,Bhubaneswar,Eastern States,East,Retail
+CUST01711,Customer 01711,Jaipur,Delhi/NCR & North,North,Retail
+CUST01712,Customer 01712,Nagpur,Western States,West,Retail
+CUST01713,Customer 01713,Kochi,Southern States,South,Retail
+CUST01714,Customer 01714,Coimbatore,Southern States,South,Retail
+CUST01715,Customer 01715,Kolkata,Eastern States,East,corporate 
+CUST01716,Customer 01716,Kochi,Southern States,South,Retail
+CUST01717,Customer 01717,Pune,Western States,West,Retail
+CUST01718,Customer 01718,Chennai,Southern States,South,Small Business
+CUST01719,Customer 01719,Hyderabad,Southern States,South,Corporate
+CUST01720,Customer 01720,Ahmedabad,Western States,West,Retail
+CUST01721,Customer 01721,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01722,Customer 01722,Bengaluru,Southern States,South,Corporate
+CUST01723,Customer 01723,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01724,Customer 01724,Nagpur,Western States,West,Retail
+CUST01725,Customer 01725,Nagpur,Western States,West,Small Business
+CUST01726,Customer 01726,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01727,Customer 01727,Hyderabad,Southern States,South,Corporate
+CUST01728,Customer 01728,Surat,Western States,West,Corporate
+CUST01729,Customer 01729,Hyderabad,Southern States,South,Retail
+CUST01730,Customer 01730,Kochi,Southern States,South,Small Business
+CUST01731,Customer 01731,Guwahati,Eastern States,East,Corporate
+CUST01732,Customer 01732,Kochi,Southern States,South,retail 
+CUST01733,Customer 01733,Kochi,Southern States,South,Retail
+CUST01734,Customer 01734,Chennai,Southern States,South,Retail
+CUST01735,Customer 01735,Chennai,Southern States,South,Corporate
+CUST01736,Customer 01736,Dehradun,Delhi/NCR & North,North,Corporate
+CUST01737,Customer 01737,Ahmedabad,Western States,West,Retail
+CUST01738,Customer 01738,Mumbai,Western States,West,Retail
+CUST01739,Customer 01739,Nagpur,Western States,West,Retail
+CUST01740,Customer 01740,Delhi,Delhi/NCR & North,North,Retail
+CUST01741,Customer 01741,Kochi,Southern States,South,Retail
+CUST01742,Customer 01742,Mumbai,Western States,West,Retail
+CUST01743,Customer 01743,Dehradun,Delhi/NCR & North,North,Retail
+CUST01744,Customer 01744,Delhi,Delhi/NCR & North,North,Corporate
+CUST01745,Customer 01745,Bhubaneswar,Eastern States,East,Retail
+CUST01746,Customer 01746,Pune,Western States,West,Corporate
+CUST01747,Customer 01747,Surat,Western States,West,Retail
+CUST01748,Customer 01748,Hyderabad,Southern States,South,Corporate
+CUST01749,Customer 01749,Guwahati,Eastern States,East,Corporate
+CUST01750,Customer 01750,Surat,Western States,West,Retail
+CUST01751,Customer 01751,Kochi,Southern States,South,Corporate
+CUST01752,Customer 01752,Coimbatore,Southern States,South,Small Business
+CUST01753,Customer 01753,Dehradun,Delhi/NCR & North,North,Retail
+CUST01754,Customer 01754,Chennai,Southern States,South,Retail
+CUST01755,Customer 01755,Ranchi,Eastern States,East,Retail
+CUST01756,Customer 01756,Chennai,Southern States,South,Small Business
+CUST01757,Customer 01757,Kolkata,Eastern States,East,Retail
+CUST01758,Customer 01758,Pune,Western States,West,Retail
+CUST01759,Customer 01759,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01760,Customer 01760,Nagpur,Western States,West,Retail
+CUST01761,Customer 01761,Kochi,Southern States,South,Retail
+CUST01762,Customer 01762,Mumbai,Western States,West,Retail
+CUST01763,Customer 01763,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01764,Customer 01764,Guwahati,Eastern States,East,Corporate
+CUST01765,Customer 01765,Bhubaneswar,Eastern States,East,Corporate
+CUST01766,Customer 01766,Delhi,Delhi/NCR & North,North,Corporate
+CUST01767,Customer 01767,Coimbatore,Southern States,South,Small Business
+CUST01768,Customer 01768,Patna,Eastern States,East,Retail
+CUST01769,Customer 01769,Coimbatore,Southern States,South,Retail
+CUST01770,Customer 01770,Kochi,Southern States,South,Retail
+CUST01771,Customer 01771,Bhubaneswar,Eastern States,East,Retail
+CUST01772,Customer 01772,Hyderabad,Southern States,South,Small Business
+CUST01773,Customer 01773,Patna,Eastern States,East,Retail
+CUST01774,Customer 01774,Chennai,Southern States,South,Corporate
+CUST01775,Customer 01775,Kochi,Southern States,South,Retail
+CUST01776,Customer 01776,Ahmedabad,Western States,West,corporate 
+CUST01777,Customer 01777,Kochi,Southern States,South,Retail
+CUST01778,Customer 01778,Mumbai,Western States,West,Small Business
+CUST01779,Customer 01779,Bhubaneswar,Eastern States,East,Corporate
+CUST01780,Customer 01780,Pune,Western States,West,Corporate
+CUST01781,Customer 01781,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01782,Customer 01782,Kochi,Southern States,South,Retail
+CUST01783,Customer 01783,Surat,Western States,West,Corporate
+CUST01784,Customer 01784,Dehradun,Delhi/NCR & North,North,Retail
+CUST01785,Customer 01785,Bengaluru,Southern States,South,Retail
+CUST01786,Customer 01786,Nagpur,Western States,West,Retail
+CUST01787,Customer 01787,Pune,Western States,West,Retail
+CUST01788,Customer 01788,Bengaluru,Southern States,South,Retail
+CUST01789,Customer 01789,Bhubaneswar,Eastern States,East,Retail
+CUST01790,Customer 01790,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01791,Customer 01791,Ahmedabad,Western States,West,Retail
+CUST01792,Customer 01792,Guwahati,Eastern States,East,Corporate
+CUST01793,Customer 01793,Kochi,Southern States,South,Small Business
+CUST01794,Customer 01794,Hyderabad,Southern States,South,Small Business
+CUST01795,Customer 01795,Pune,Western States,West,Small Business
+CUST01796,Customer 01796,Chennai,Southern States,South,Corporate
+CUST01797,Customer 01797,Dehradun,Delhi/NCR & North,North,Retail
+CUST01798,Customer 01798,Jaipur,Delhi/NCR & North,North,Retail
+CUST01799,Customer 01799,Delhi,Delhi/NCR & North,North,Retail
+CUST01800,Customer 01800,Kolkata,Eastern States,East,Retail
+CUST01801,Customer 01801,Ahmedabad,Western States,West,Small Business
+CUST01802,Customer 01802,Bengaluru,Southern States,South,Retail
+CUST01803,Customer 01803,Guwahati,Eastern States,East,Retail
+CUST01804,Customer 01804,Chennai,Southern States,South,Retail
+CUST01805,Customer 01805,Kolkata,Eastern States,East,Corporate
+CUST01806,Customer 01806,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01807,Customer 01807,Nagpur,Western States,West,Corporate
+CUST01808,Customer 01808,Delhi,Delhi/NCR & North,North,Corporate
+CUST01809,Customer 01809,Bengaluru,Southern States,South,Corporate
+CUST01810,Customer 01810,Dehradun,Delhi/NCR & North,North,Small Business
+CUST01811,Customer 01811,Ahmedabad,Western States,West,Small Business
+CUST01812,Customer 01812,Delhi,Delhi/NCR & North,North,Corporate
+CUST01813,Customer 01813,Surat,Western States,West,Small Business
+CUST01814,Customer 01814,Nagpur,Western States,West,Small Business
+CUST01815,Customer 01815,Bhubaneswar,Eastern States,East,Corporate
+CUST01816,Customer 01816,Dehradun,Delhi/NCR & North,North,Retail
+CUST01817,Customer 01817,Chennai,Southern States,South,Retail
+CUST01818,Customer 01818,Guwahati,Eastern States,East,Retail
+CUST01819,Customer 01819,Nagpur,Western States,West,Retail
+CUST01820,Customer 01820,Kolkata,Eastern States,East,Corporate
+CUST01821,Customer 01821,Guwahati,Eastern States,East,Corporate
+CUST01822,Customer 01822,Kolkata,Eastern States,East,Small Business
+CUST01823,Customer 01823,Kochi,Southern States,South,Retail
+CUST01824,Customer 01824,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01825,Customer 01825,Guwahati,Eastern States,East,Retail
+CUST01826,Customer 01826,Surat,Western States,West,Retail
+CUST01827,Customer 01827,Bhubaneswar,Eastern States,East,Retail
+CUST01828,Customer 01828,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01829,Customer 01829,Kochi,Southern States,South,Small Business
+CUST01830,Customer 01830,Patna,Eastern States,East,Retail
+CUST01831,Customer 01831,Lucknow,Delhi/NCR & North,North,Retail
+CUST01832,Customer 01832,Kochi,Southern States,South,Small Business
+CUST01833,Customer 01833,Mumbai,Western States,West,Retail
+CUST01834,Customer 01834,Ranchi,Eastern States,East,Small Business
+CUST01835,Customer 01835,Pune,Western States,West,Retail
+CUST01836,Customer 01836,Hyderabad,Southern States,South,Corporate
+CUST01837,Customer 01837,Hyderabad,Southern States,South,Retail
+CUST01838,Customer 01838,Delhi,Delhi/NCR & North,North,Retail
+CUST01839,Customer 01839,Ahmedabad,Western States,West,Retail
+CUST01840,Customer 01840,Pune,Western States,West,Corporate
+CUST01841,Customer 01841,Guwahati,Eastern States,East,Small Business
+CUST01842,Customer 01842,Ranchi,Eastern States,East,Retail
+CUST01843,Customer 01843,Kolkata,Eastern States,East,Corporate
+CUST01844,Customer 01844,Coimbatore,Southern States,South,Corporate
+CUST01845,Customer 01845,Pune,Western States,West,Corporate
+CUST01846,Customer 01846,Ahmedabad,Western States,West,Retail
+CUST01847,Customer 01847,Kochi,Southern States,South,Corporate
+CUST01848,Customer 01848,Delhi,Delhi/NCR & North,North,Retail
+CUST01849,Customer 01849,Bhubaneswar,Eastern States,East,Retail
+CUST01850,Customer 01850,Bengaluru,Southern States,South,Small Business
+CUST01851,Customer 01851,Kochi,Southern States,South,Retail
+CUST01852,Customer 01852,Patna,Eastern States,East,Small Business
+CUST01853,Customer 01853,Kolkata,Eastern States,East,Small Business
+CUST01854,Customer 01854,Mumbai,Western States,West,Corporate
+CUST01855,Customer 01855,Coimbatore,Southern States,South,Retail
+CUST01856,Customer 01856,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01857,Customer 01857,Coimbatore,Southern States,South,Retail
+CUST01858,Customer 01858,Bengaluru,Southern States,South,Small Business
+CUST01859,Customer 01859,Pune,Western States,West,Retail
+CUST01860,Customer 01860,Hyderabad,Southern States,South,Corporate
+CUST01861,Customer 01861,Jaipur,Delhi/NCR & North,North,Retail
+CUST01862,Customer 01862,Coimbatore,Southern States,South,Corporate
+CUST01863,Customer 01863,Lucknow,Delhi/NCR & North,North,Corporate
+CUST01864,Customer 01864,Bengaluru,Southern States,South,Retail
+CUST01865,Customer 01865,Pune,Western States,West,Retail
+CUST01866,Customer 01866,Dehradun,Delhi/NCR & North,North,Small Business
+CUST01867,Customer 01867,Guwahati,Eastern States,East,Retail
+CUST01868,Customer 01868,Nagpur,Western States,West,Corporate
+CUST01869,Customer 01869,Nagpur,Western States,West,Retail
+CUST01870,Customer 01870,Chennai,Southern States,South,Corporate
+CUST01871,Customer 01871,Patna,Eastern States,East,Retail
+CUST01872,Customer 01872,Pune,Western States,West,Small Business
+CUST01873,Customer 01873,Lucknow,Delhi/NCR & North,North,Retail
+CUST01874,Customer 01874,Surat,Western States,West,Retail
+CUST01875,Customer 01875,Guwahati,Eastern States,East,Retail
+CUST01876,Customer 01876,Coimbatore,Southern States,South,small business 
+CUST01877,Customer 01877,Delhi,Delhi/NCR & North,North,Retail
+CUST01878,Customer 01878,Coimbatore,Southern States,South,Small Business
+CUST01879,Customer 01879,Surat,Western States,West,Small Business
+CUST01880,Customer 01880,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01881,Customer 01881,Chennai,Southern States,South,Retail
+CUST01882,Customer 01882,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01883,Customer 01883,Delhi,Delhi/NCR & North,North,Retail
+CUST01884,Customer 01884,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01885,Customer 01885,Ahmedabad,Western States,West,Retail
+CUST01886,Customer 01886,Pune,Western States,West,Small Business
+CUST01887,Customer 01887,Hyderabad,Southern States,South,Retail
+CUST01888,Customer 01888,Chennai,Southern States,South,Retail
+CUST01889,Customer 01889,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01890,Customer 01890,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01891,Customer 01891,Delhi,Delhi/NCR & North,North,Corporate
+CUST01892,Customer 01892,Pune,Western States,West,Corporate
+CUST01893,Customer 01893,Coimbatore,Southern States,South,Corporate
+CUST01894,Customer 01894,Kochi,Southern States,South,Corporate
+CUST01895,Customer 01895,Delhi,Delhi/NCR & North,North,Corporate
+CUST01896,Customer 01896,Lucknow,Delhi/NCR & North,North,Retail
+CUST01897,Customer 01897,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01898,Customer 01898,Guwahati,Eastern States,East,Corporate
+CUST01899,Customer 01899,Surat,Western States,West,Small Business
+CUST01900,Customer 01900,Kolkata,Eastern States,East,Retail
+CUST01901,Customer 01901,Patna,Eastern States,East,Retail
+CUST01902,Customer 01902,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01903,Customer 01903,Bengaluru,Southern States,South,Retail
+CUST01904,Customer 01904,Ahmedabad,Western States,West,Corporate
+CUST01905,Customer 01905,Surat,Western States,West,Retail
+CUST01906,Customer 01906,Coimbatore,Southern States,South,Small Business
+CUST01907,Customer 01907,Delhi,Delhi/NCR & North,North,Corporate
+CUST01908,Customer 01908,Hyderabad,Southern States,South,Retail
+CUST01909,Customer 01909,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01910,Customer 01910,Bengaluru,Southern States,South,Corporate
+CUST01911,Customer 01911,Chennai,Southern States,South,Small Business
+CUST01912,Customer 01912,Patna,Eastern States,East,Small Business
+CUST01913,Customer 01913,Surat,Western States,West,Small Business
+CUST01914,Customer 01914,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01915,Customer 01915,Kolkata,Eastern States,East,Retail
+CUST01916,Customer 01916,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01917,Customer 01917,Mumbai,Western States,West,Corporate
+CUST01918,Customer 01918,Kochi,Southern States,South,Retail
+CUST01919,Customer 01919,Kochi,Southern States,South,Small Business
+CUST01920,Customer 01920,Ahmedabad,Western States,West,Retail
+CUST01921,Customer 01921,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01922,Customer 01922,Bengaluru,Southern States,South,Retail
+CUST01923,Customer 01923,Dehradun,Delhi/NCR & North,North,Retail
+CUST01924,Customer 01924,Guwahati,Eastern States,East,Corporate
+CUST01925,Customer 01925,Ranchi,Eastern States,East,Corporate
+CUST01926,Customer 01926,Chennai,Southern States,South,Retail
+CUST01927,Customer 01927,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01928,Customer 01928,Mumbai,Western States,West,Retail
+CUST01929,Customer 01929,Bengaluru,Southern States,South,Corporate
+CUST01930,Customer 01930,Chennai,Southern States,South,Corporate
+CUST01931,Customer 01931,Kochi,Southern States,South,Small Business
+CUST01932,Customer 01932,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01933,Customer 01933,Jaipur,Delhi/NCR & North,North,Retail
+CUST01934,Customer 01934,Lucknow,Delhi/NCR & North,North,Retail
+CUST01935,Customer 01935,Kochi,Southern States,South,Retail
+CUST01936,Customer 01936,Ahmedabad,Western States,West,Small Business
+CUST01937,Customer 01937,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01938,Customer 01938,Lucknow,Delhi/NCR & North,North,Retail
+CUST01939,Customer 01939,Ranchi,Eastern States,East,Small Business
+CUST01940,Customer 01940,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01941,Customer 01941,Delhi,Delhi/NCR & North,North,Corporate
+CUST01942,Customer 01942,Jaipur,Delhi/NCR & North,North,Corporate
+CUST01943,Customer 01943,Delhi,Delhi/NCR & North,North,Retail
+CUST01944,Customer 01944,Delhi,Delhi/NCR & North,North,retail 
+CUST01945,Customer 01945,Hyderabad,Southern States,South,Retail
+CUST01946,Customer 01946,Ahmedabad,Western States,West,Retail
+CUST01947,Customer 01947,Chennai,Southern States,South,Retail
+CUST01948,Customer 01948,Surat,Western States,West,Retail
+CUST01949,Customer 01949,Ahmedabad,Western States,West,Small Business
+CUST01950,Customer 01950,Dehradun,Delhi/NCR & North,North,Retail
+CUST01951,Customer 01951,Ahmedabad,Western States,West,Corporate
+CUST01952,Customer 01952,Kolkata,Eastern States,East,Corporate
+CUST01953,Customer 01953,Surat,Western States,West,retail 
+CUST01954,Customer 01954,Dehradun,Delhi/NCR & North,North,Retail
+CUST01955,Customer 01955,Mumbai,Western States,West,Retail
+CUST01956,Customer 01956,Guwahati,Eastern States,East,Small Business
+CUST01957,Customer 01957,Jaipur,Delhi/NCR & North,North,Retail
+CUST01958,Customer 01958,Patna,Eastern States,East,Retail
+CUST01959,Customer 01959,Guwahati,Eastern States,East,Retail
+CUST01960,Customer 01960,Jaipur,Delhi/NCR & North,North,Small Business
+CUST01961,Customer 01961,Delhi,Delhi/NCR & North,North,Small Business
+CUST01962,Customer 01962,Kolkata,Eastern States,East,Retail
+CUST01963,Customer 01963,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01964,Customer 01964,Lucknow,Delhi/NCR & North,North,Retail
+CUST01965,Customer 01965,Mumbai,Western States,West,Small Business
+CUST01966,Customer 01966,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01967,Customer 01967,Dehradun,Delhi/NCR & North,North,Corporate
+CUST01968,Customer 01968,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01969,Customer 01969,Mumbai,Western States,West,Retail
+CUST01970,Customer 01970,Surat,Western States,West,Retail
+CUST01971,Customer 01971,Bengaluru,Southern States,South,Retail
+CUST01972,Customer 01972,Coimbatore,Southern States,South,Small Business
+CUST01973,Customer 01973,Mumbai,Western States,West,Retail
+CUST01974,Customer 01974,Nagpur,Western States,West,Retail
+CUST01975,Customer 01975,Jaipur,Delhi/NCR & North,North,Retail
+CUST01976,Customer 01976,Dehradun,Delhi/NCR & North,North,Corporate
+CUST01977,Customer 01977,Ahmedabad,Western States,West,Small Business
+CUST01978,Customer 01978,Chennai,Southern States,South,Corporate
+CUST01979,Customer 01979,Dehradun,Delhi/NCR & North,North,Retail
+CUST01980,Customer 01980,Chandigarh,Delhi/NCR & North,North,Corporate
+CUST01981,Customer 01981,Chandigarh,Delhi/NCR & North,North,Retail
+CUST01982,Customer 01982,Bengaluru,Southern States,South,Retail
+CUST01983,Customer 01983,Delhi,Delhi/NCR & North,North,Retail
+CUST01984,Customer 01984,Hyderabad,Southern States,South,Small Business
+CUST01985,Customer 01985,Bhubaneswar,Eastern States,East,Small Business
+CUST01986,Customer 01986,Coimbatore,Southern States,South,Retail
+CUST01987,Customer 01987,Nagpur,Western States,West,Retail
+CUST01988,Customer 01988,Pune,Western States,West,Retail
+CUST01989,Customer 01989,Surat,Western States,West,Corporate
+CUST01990,Customer 01990,Mumbai,Western States,West,Retail
+CUST01991,Customer 01991,Surat,Western States,West,Retail
+CUST01992,Customer 01992,Bengaluru,Southern States,South,Corporate
+CUST01993,Customer 01993,Bhubaneswar,Eastern States,East,Retail
+CUST01994,Customer 01994,Lucknow,Delhi/NCR & North,North,Small Business
+CUST01995,Customer 01995,Pune,Western States,West,Retail
+CUST01996,Customer 01996,Patna,Eastern States,East,Retail
+CUST01997,Customer 01997,Dehradun,Delhi/NCR & North,North,Retail
+CUST01998,Customer 01998,Chandigarh,Delhi/NCR & North,North,Small Business
+CUST01999,Customer 01999,Bengaluru,Southern States,South,Retail
+CUST02000,Customer 02000,Guwahati,Eastern States,East,Retail

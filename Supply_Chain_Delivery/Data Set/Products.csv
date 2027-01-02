@@ -1,0 +1,201 @@
+﻿Product_ID,Product_Name,Category,Subcategory,Unit_Cost,Unit_Price
+PROD0001,Home Electronics Product 001,Electronics,Home Electronics,1891.69,2291.84
+PROD0002,Computers Product 002,Electronics,Computers,4833.02,6022.12
+PROD0003,Mobile Accessories Product 003,Electronics,Mobile Accessories,4813.62,6713.97
+PROD0004,Audio Product 004,Electronics,Audio,5845.08,8486.58
+PROD0005,Home Electronics Product 005,Electronics,Home Electronics,10195.41,15438.29
+PROD0006,Home Electronics Product 006,Electronics,Home Electronics,1802.79,2548.37
+PROD0007,Mobile Accessories Product 007,Electronics,Mobile Accessories,963.61,1363.42
+PROD0008,Audio Product 008,Electronics,Audio,11747.25,17637.86
+PROD0009,Mobile Accessories Product 009,Electronics,Mobile Accessories,6033.56,7159.95
+PROD0010,Home Electronics Product 010,Electronics,Home Electronics,9685.94,14495.66
+PROD0011,Computers Product 011,Electronics,Computers,6503.86,7603.19
+PROD0012,Mobile Accessories Product 012,Electronics,Mobile Accessories,3502.95,4387.34
+PROD0013,Home Electronics Product 013,Electronics,Home Electronics,11226.52,14074.36
+PROD0014,Mobile Accessories Product 014,Electronics,Mobile Accessories,11736.13,15528.94
+PROD0015,Computers Product 015,Electronics,Computers,666.96,824.8
+PROD0016,Computers Product 016,Electronics,Computers,7083.52,8662.42
+PROD0017,Computers Product 017,Electronics,Computers,3760.83,5340.23
+PROD0018,Mobile Accessories Product 018,Electronics,Mobile Accessories,11803.0,13308.46
+PROD0019, Mobile Accessories Product 019 ,Electronics,Mobile Accessories,1376.9,2049.48
+PROD0020,Mobile Accessories Product 020,Electronics,Mobile Accessories,7583.37,8876.61
+PROD0021,Mobile Accessories Product 021,Electronics,Mobile Accessories,7983.06,9274.62
+PROD0022,Computers Product 022,Electronics,Computers,9081.29,12658.11
+PROD0023,Mobile Accessories Product 023,Electronics,Mobile Accessories,6609.67,8349.09
+PROD0024,Audio Product 024,Electronics,Audio,3360.08,3953.94
+PROD0025,Mobile Accessories Product 025,Electronics,Mobile Accessories,2157.91,3338.7
+PROD0026,Audio Product 026,Electronics,Audio,11805.88,17036.25
+PROD0027,Home Electronics Product 027,Electronics,Home Electronics,3270.18,4649.46
+PROD0028,Mobile Accessories Product 028,Electronics,Mobile Accessories,9320.51,13026.37
+PROD0029,Mobile Accessories Product 029,Electronics,Mobile Accessories,2654.71,3466.31
+PROD0030,Computers Product 030,Electronics,Computers,5351.82,7449.38
+PROD0031,Mobile Accessories Product 031,Electronics,Mobile Accessories,10524.81,13321.08
+PROD0032,Mobile Accessories Product 032,Electronics,Mobile Accessories,5521.19,8525.01
+PROD0033,Home Electronics Product 033,Electronics,Home Electronics,1245.04,1849.54
+PROD0034,Mobile Accessories Product 034,Electronics,Mobile Accessories,6723.5,7965.67
+PROD0035,Home Electronics Product 035,Electronics,Home Electronics,8026.86,9084.01
+PROD0036,Computers Product 036,Electronics,Computers,11765.92,15036.12
+PROD0037,Home Electronics Product 037,Electronics,Home Electronics,4399.97,6069.89
+PROD0038,Mobile Accessories Product 038,Electronics,Mobile Accessories,6877.57,8469.6
+PROD0039,Audio Product 039,Electronics,Audio,3886.24,4473.23
+PROD0040,Mobile Accessories Product 040,Electronics,Mobile Accessories,10904.34,15495.28
+PROD0041,Footwear Product 041,Apparel,Footwear,4903.63,5650.71
+PROD0042,Women's Wear Product 042,Apparel,Women's Wear,10488.18,14193.72
+PROD0043,Women's Wear Product 043,Apparel,Women's Wear,5889.38,8445.26
+PROD0044,Men's Wear Product 044,Apparel,Men's Wear,4476.39,6146.52
+PROD0045,Men's Wear Product 045,Apparel,Men's Wear,1152.67,1762.37
+PROD0046,Accessories Product 046,Apparel,Accessories,10931.59,13644.4
+PROD0047,Women's Wear Product 047,Apparel,Women's Wear,2584.33,3418.04
+PROD0048,Accessories Product 048,Apparel,Accessories,9021.56,11860.34
+PROD0049,Women's Wear Product 049,Apparel,Women's Wear,11077.66,16946.21
+PROD0050,Accessories Product 050,Apparel,Accessories,8178.59,10585.65
+PROD0051,Accessories Product 051,Apparel,Accessories,2805.48,4005.73
+PROD0052,Women's Wear Product 052,Apparel,Women's Wear,4161.76,5200.33
+PROD0053,Accessories Product 053,Apparel,Accessories,1270.41,1432.89
+PROD0054,Men's Wear Product 054,Apparel,Men's Wear,9919.33,13476.0
+PROD0055,Accessories Product 055,Apparel,Accessories,10835.0,13383.09
+PROD0056,Footwear Product 056,Apparel,Footwear,3579.47,4421.39
+PROD0057,Accessories Product 057,Apparel,Accessories,7785.19,9429.74
+PROD0058,Women's Wear Product 058,Apparel,Women's Wear,5862.99,6974.52
+PROD0059,Men's Wear Product 059,Apparel,Men's Wear,7772.29,10631.08
+PROD0060,Women's Wear Product 060,Apparel,Women's Wear,2024.0,2920.5
+PROD0061,Women's Wear Product 061,Apparel,Women's Wear,6258.37,8414.33
+PROD0062,Women's Wear Product 062,Apparel,Women's Wear,2774.63,3454.9
+PROD0063,Men's Wear Product 063,Apparel,Men's Wear,646.67,729.12
+PROD0064,Footwear Product 064,Apparel,Footwear,1934.66,2483.55
+PROD0065,Men's Wear Product 065,Apparel,Men's Wear,4773.35,7369.58
+PROD0066,Footwear Product 066,Apparel,Footwear,9320.81,10781.16
+PROD0067,Accessories Product 067,Apparel,Accessories,11329.99,15179.74
+PROD0068,Men's Wear Product 068,Apparel,Men's Wear,9620.89,13440.24
+PROD0069,Footwear Product 069,Apparel,Footwear,756.01,969.24
+PROD0070,Women's Wear Product 070,Apparel,Women's Wear,2211.45,2783.79
+PROD0071,Women's Wear Product 071,Apparel,Women's Wear,2993.41,3458.77
+PROD0072,Footwear Product 072,Apparel,Footwear,4844.3,5993.8
+PROD0073,Accessories Product 073,Apparel,Accessories,6593.9,8413.19
+PROD0074,Women's Wear Product 074,Apparel,Women's Wear,3539.87,4950.12
+PROD0075,Footwear Product 075,Apparel,Footwear,2068.66,2836.15
+PROD0076,Women's Wear Product 076,Apparel,Women's Wear,5079.63,6342.39
+PROD0077,Footwear Product 077,Apparel,Footwear,6310.64,8680.58
+PROD0078,Men's Wear Product 078,Apparel,Men's Wear,4337.67,5326.87
+PROD0079,Men's Wear Product 079,Apparel,Men's Wear,2440.05,3040.25
+PROD0080,Women's Wear Product 080,Apparel,Women's Wear,11828.8,15948.29
+PROD0081,Furniture Product 081,Home & Kitchen,Furniture,5242.4,6649.81
+PROD0082,Home Decor Product 082,Home & Kitchen,Home Decor,10508.8,13977.33
+PROD0083,Furniture Product 083,Home & Kitchen,Furniture,11115.91,15467.26
+PROD0084,Home Decor Product 084,Home & Kitchen,Home Decor,358.79,422.67
+PROD0085,Kitchenware Product 085,Home & Kitchen,Kitchenware,11469.22,14093.75
+PROD0086,Kitchenware Product 086,Home & Kitchen,Kitchenware,6346.9,9074.1
+PROD0087,Furniture Product 087,Home & Kitchen,Furniture,142.01,173.84
+PROD0088,Furniture Product 088,Home & Kitchen,Furniture,2442.6,2811.42
+PROD0089,Appliances Product 089,Home & Kitchen,Appliances,2630.83,3168.86
+PROD0090,Furniture Product 090,Home & Kitchen,Furniture,5938.13,6725.26
+PROD0091,Home Decor Product 091,Home & Kitchen,Home Decor,11740.2,14227.33
+PROD0092,Home Decor Product 092,Home & Kitchen,Home Decor,11259.84,13410.92
+PROD0093,Home Decor Product 093,Home & Kitchen,Home Decor,7768.85,11319.3
+PROD0094,Kitchenware Product 094,Home & Kitchen,Kitchenware,6289.78,8165.59
+PROD0095,Kitchenware Product 095,Home & Kitchen,Kitchenware,2121.63,3186.62
+PROD0096,Appliances Product 096,Home & Kitchen,Appliances,7393.38,8537.57
+PROD0097,Appliances Product 097,Home & Kitchen,Appliances,2704.26,3783.23
+PROD0098,Furniture Product 098,Home & Kitchen,Furniture,11023.42,13589.8
+PROD0099,Furniture Product 099,Home & Kitchen,Furniture,781.05,1114.18
+PROD0100,Appliances Product 100,Home & Kitchen,Appliances,6450.28,9115.47
+PROD0101,Home Decor Product 101,Home & Kitchen,Home Decor,10120.47,14004.89
+PROD0102,Home Decor Product 102,Home & Kitchen,Home Decor,1892.43,2224.0
+PROD0103,Home Decor Product 103,Home & Kitchen,Home Decor,1680.83,2147.12
+PROD0104,Furniture Product 104,Home & Kitchen,Furniture,3005.44,3772.6
+PROD0105,Appliances Product 105,Home & Kitchen,Appliances,10758.14,13684.21
+PROD0106,Home Decor Product 106,Home & Kitchen,Home Decor,9517.52,12800.71
+PROD0107,Furniture Product 107,Home & Kitchen,Furniture,6755.48,9238.61
+PROD0108,Appliances Product 108,Home & Kitchen,Appliances,1988.39,2591.29
+PROD0109,Kitchenware Product 109,Home & Kitchen,Kitchenware,7093.61,10752.92
+PROD0110,Kitchenware Product 110,Home & Kitchen,Kitchenware,10769.24,12276.45
+PROD0111,Appliances Product 111,Home & Kitchen,Appliances,1141.22,1310.13
+PROD0112,Home Decor Product 112,Home & Kitchen,Home Decor,10764.74,15923.88
+PROD0113,Home Decor Product 113,Home & Kitchen,Home Decor,196.73,222.25
+PROD0114,Home Decor Product 114,Home & Kitchen,Home Decor,8013.49,12098.88
+PROD0115,Home Decor Product 115,Home & Kitchen,Home Decor,5182.42,5916.57
+PROD0116,Kitchenware Product 116,Home & Kitchen,Kitchenware,7378.3,10272.64
+PROD0117,Kitchenware Product 117,Home & Kitchen,Kitchenware,2446.3,3210.15
+PROD0118,Furniture Product 118,Home & Kitchen,Furniture,7546.71,10869.43
+PROD0119,Home Decor Product 119,Home & Kitchen,Home Decor,10085.84,14217.52
+PROD0120,Home Decor Product 120,Home & Kitchen,Home Decor,8984.8,13270.78
+PROD0121,Packaging Product 121,Industrial,Packaging,1101.17,1337.56
+PROD0122,Safety Equipment Product 122,Industrial,Safety Equipment,1709.7,2558.43
+PROD0123,Safety Equipment Product 123,Industrial,Safety Equipment,224.04,282.88
+PROD0124,Packaging Product 124,Industrial,Packaging,5465.47,7900.66
+PROD0125,Packaging Product 125,Industrial,Packaging,2552.9,3057.08
+PROD0126,Packaging Product 126,Industrial,Packaging,11694.89,15882.71
+PROD0127,Components Product 127,Industrial,Components,8616.94,11274.19
+PROD0128,Components Product 128,Industrial,Components,6043.53,8986.62
+PROD0129,Safety Equipment Product 129,Industrial,Safety Equipment,11608.88,14523.59
+PROD0130,Tools Product 130,Industrial,Tools,628.05,754.03
+PROD0131,Tools Product 131,Industrial,Tools,7816.75,9012.65
+PROD0132,Components Product 132,Industrial,Components,2459.97,3777.01
+PROD0133,Safety Equipment Product 133,Industrial,Safety Equipment,10086.11,15149.92
+PROD0134, Components Product 134 ,Industrial,Components,7390.62,8844.94
+PROD0135,Safety Equipment Product 135,Industrial,Safety Equipment,6721.39,8170.01
+PROD0136,Packaging Product 136,Industrial,Packaging,10644.92,12773.76
+PROD0137,Tools Product 137,Industrial,Tools,6552.43,8401.29
+PROD0138,Tools Product 138,Industrial,Tools,4517.78,5257.71
+PROD0139,Safety Equipment Product 139,Industrial,Safety Equipment,4769.96,6583.88
+PROD0140,Tools Product 140,Industrial,Tools,8574.67,10470.14
+PROD0141,Tools Product 141,Industrial,Tools,7782.51,11502.2
+PROD0142,Components Product 142,Industrial,Components,7616.41,11637.09
+PROD0143,Safety Equipment Product 143,Industrial,Safety Equipment,292.49,350.74
+PROD0144, Packaging Product 144 ,Industrial,Packaging,4578.82,5953.4
+PROD0145, Tools Product 145 ,Industrial,Tools,679.94,944.27
+PROD0146,Packaging Product 146,Industrial,Packaging,2710.0,3894.7
+PROD0147,Components Product 147,Industrial,Components,5996.92,6912.84
+PROD0148,Components Product 148,Industrial,Components,481.35,657.09
+PROD0149,Components Product 149,Industrial,Components,8431.23,10296.87
+PROD0150,Components Product 150,Industrial,Components,4224.57,5960.66
+PROD0151,Tools Product 151,Industrial,Tools,5016.68,7602.97
+PROD0152,Packaging Product 152,Industrial,Packaging,9490.52,14283.65
+PROD0153,Tools Product 153,Industrial,Tools,8947.58,13560.43
+PROD0154,Components Product 154,Industrial,Components,3360.58,3850.39
+PROD0155,Safety Equipment Product 155,Industrial,Safety Equipment,10586.39,13676.6
+PROD0156,Safety Equipment Product 156,Industrial,Safety Equipment,7185.74,10356.08
+PROD0157,Tools Product 157,Industrial,Tools,6267.89,8441.02
+PROD0158,Tools Product 158,Industrial,Tools,8009.7,9246.36
+PROD0159,Tools Product 159,Industrial,Tools,1390.77,1698.42
+PROD0160,Packaging Product 160,Industrial,Packaging,2347.28,3115.6
+PROD0161,Medical Supplies Product 161,Health & Personal Care,Medical Supplies,9851.14,12045.04
+PROD0162,Medical Supplies Product 162,Health & Personal Care,Medical Supplies,10417.48,16092.47
+PROD0163,Wellness Product 163,Health & Personal Care,Wellness,956.67,1149.97
+PROD0164,Medical Supplies Product 164,Health & Personal Care,Medical Supplies,5413.84,8017.74
+PROD0165,Medical Supplies Product 165,Health & Personal Care,Medical Supplies,7634.52,8986.37
+PROD0166,Medical Supplies Product 166,Health & Personal Care,Medical Supplies,876.31,1152.66
+PROD0167,Medical Supplies Product 167,Health & Personal Care,Medical Supplies,9755.35,11915.0
+PROD0168,Wellness Product 168,Health & Personal Care,Wellness,9436.26,11447.02
+PROD0169, Beauty Product 169 ,Health & Personal Care,Beauty,5036.16,7779.88
+PROD0170,Personal Care Product 170,Health & Personal Care,Personal Care,10769.52,13979.27
+PROD0171,Personal Care Product 171,Health & Personal Care,Personal Care,7724.31,11133.42
+PROD0172,Personal Care Product 172,Health & Personal Care,Personal Care,7401.02,10161.01
+PROD0173,Beauty Product 173,Health & Personal Care,Beauty,11343.7,16052.37
+PROD0174,Personal Care Product 174,Health & Personal Care,Personal Care,5018.52,7095.23
+PROD0175,Beauty Product 175,Health & Personal Care,Beauty,7976.18,11824.05
+PROD0176,Wellness Product 176,Health & Personal Care,Wellness,1211.0,1597.19
+PROD0177,Personal Care Product 177,Health & Personal Care,Personal Care,6686.8,8655.77
+PROD0178,Personal Care Product 178,Health & Personal Care,Personal Care,3749.88,4447.18
+PROD0179,Wellness Product 179,Health & Personal Care,Wellness,2223.91,3327.01
+PROD0180,Wellness Product 180,Health & Personal Care,Wellness,7265.85,9788.13
+PROD0181,Personal Care Product 181,Health & Personal Care,Personal Care,10449.7,13869.5
+PROD0182,Personal Care Product 182,Health & Personal Care,Personal Care,10464.25,15621.1
+PROD0183,Beauty Product 183,Health & Personal Care,Beauty,10021.27,11378.97
+PROD0184,Personal Care Product 184,Health & Personal Care,Personal Care,2497.23,3090.71
+PROD0185,Wellness Product 185,Health & Personal Care,Wellness,1784.85,2283.41
+PROD0186,Personal Care Product 186,Health & Personal Care,Personal Care,2314.27,3316.12
+PROD0187,Beauty Product 187,Health & Personal Care,Beauty,2526.11,3736.28
+PROD0188,Personal Care Product 188,Health & Personal Care,Personal Care,11490.18,14542.65
+PROD0189,Wellness Product 189,Health & Personal Care,Wellness,11638.5,13455.14
+PROD0190,Beauty Product 190,Health & Personal Care,Beauty,4556.99,6590.04
+PROD0191,Wellness Product 191,Health & Personal Care,Wellness,10125.85,11671.84
+PROD0192,Medical Supplies Product 192,Health & Personal Care,Medical Supplies,2129.05,2812.77
+PROD0193,Beauty Product 193,Health & Personal Care,Beauty,2212.79,2530.55
+PROD0194,Beauty Product 194,Health & Personal Care,Beauty,4407.24,6633.25
+PROD0195,Medical Supplies Product 195,Health & Personal Care,Medical Supplies,11685.03,15654.94
+PROD0196,Beauty Product 196,Health & Personal Care,Beauty,2843.69,4112.99
+PROD0197, Wellness Product 197 ,Health & Personal Care,Wellness,1441.02,1637.78
+PROD0198,Beauty Product 198,Health & Personal Care,Beauty,9074.03,12072.28
+PROD0199,Personal Care Product 199,Health & Personal Care,Personal Care,8119.76,10746.14
+PROD0200,Beauty Product 200,Health & Personal Care,Beauty,7581.16,9793.62
